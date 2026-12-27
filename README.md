@@ -1,2 +1,2 @@
-Portfolio 2027 — copied from the 2026 site (live at the link below).
-https://krishnaabanerjee.github.io/uiuxportfolio/
+Portfolio site (live at the link below).
+[https://krishnaabanerjee.github.io/uiuxportfolio/](https://krishnaabanerjee.github.io/designportfolio/)
