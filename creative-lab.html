@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Lab — Krishna Banerjee</title>
+  <meta name="description" content="Interaction experiments, posters, doodles, photography, concepts and writing by Krishna Banerjee.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css?v=2027-58">
+  <link rel="stylesheet" href="src/creative-lab.css?v=13">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+
+<body class="cl-page">
+
+  <div class="custom-cursor" id="customCursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-text"></span>
+  </div>
+
+  <div class="page-container">
+
+    <header class="header">
+      <a href="index.html#home" class="logo magnetic">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </span>
+        <span class="logo-text">Krishna Banerjee</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html#projects" class="nav-link magnetic">Explore Projects</a>
+        <a href="about.html" class="nav-link magnetic">About Me</a>
+        <a href="creative-lab.html" class="nav-link magnetic" aria-current="page">Creative Lab</a>
+        <a href="resume.html" class="nav-link magnetic">Resume</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="#footer" class="btn btn-connect magnetic">Let's Connect</a>
+      </div>
+
+      <!-- Responsive Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="drawer-nav">
+        <a href="index.html#projects" class="drawer-link">Explore Projects</a>
+        <a href="about.html" class="drawer-link">About Me</a>
+        <a href="creative-lab.html" class="drawer-link">Creative Lab</a>
+        <a href="resume.html" class="drawer-link">Resume</a>
+        <a href="#footer" class="drawer-link drawer-btn">Let's Connect</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="cl-intro">
+        <h1>Creative lab.</h1>
+        <p>Things I make when nobody asked for them.</p>
+        <nav class="cl-index" aria-label="On this page">
+          <a href="#experiments">Experiments</a>
+          <a href="#posters">Posters</a>
+          <a href="#doodles">Doodles</a>
+          <a href="#photography">Photography</a>
+          <a href="#concepts">Concepts</a>
+          <a href="#writing">Writing</a>
+        </nav>
+      </section>
+
+      <section class="cl-section cl-dark" id="experiments">
+        <div class="cl-wrap">
+          <h2>Experiments</h2>
+          <div class="cl-float-stage" id="clStage" aria-hidden="true">
+            <div class="cl-card"><div class="cl-card-in"><video src="assets/lab/air-typewriter.mp4#t=0.1" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div></div>
+            <div class="cl-card"><div class="cl-card-in"><video src="assets/lab/birthday-site.mp4#t=0.1" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div></div>
+            <div class="cl-card"><div class="cl-card-in"><video src="assets/lab/sunflower.mp4#t=0.1" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div></div>
+            <div class="cl-card"><div class="cl-card-in"><video src="assets/lab/shapes-play.mp4#t=0.1" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div></div>
+            <div class="cl-card"><div class="cl-card-in"><video src="assets/lab/custom-cursor.mp4#t=0.1" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div></div>
+            <div class="cl-card"><div class="cl-card-in"><video src="assets/lab/micro-animation.mp4#t=0.1" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cl-section cl-paper cl-hscroll" id="posters">
+        <div class="cl-hpin" id="clPin">
+          <div class="cl-hstage">
+            <div class="cl-wrap"><h2>Posters</h2></div>
+            <div class="cl-track" id="clTrack">
+              <figure class="cl-poster cl-tall"><button type="button" class="cl-open" data-group="posters" data-full="assets/posters/chaos-and-clarity.jpg"><img src="assets/posters/chaos-and-clarity.jpg" alt="Between chaos and clarity poster" loading="eager" draggable="false"></button><figcaption>Between chaos and clarity</figcaption></figure>
+              <figure class="cl-poster cl-tall"><button type="button" class="cl-open" data-group="posters" data-full="assets/posters/guidance.jpg"><img src="assets/posters/guidance.jpg" alt="Overflow of thoughts poster" loading="eager" draggable="false"></button><figcaption>Overflow of thoughts</figcaption></figure>
+              <figure class="cl-poster cl-wide"><button type="button" class="cl-open" data-group="posters" data-full="assets/posters/poster.jpg"><img src="assets/posters/poster.jpg" alt="The coffee club poster" loading="eager" draggable="false"></button><figcaption>The coffee club</figcaption></figure>
+              <figure class="cl-poster cl-wide"><button type="button" class="cl-open" data-group="posters" data-full="assets/posters/newspaper.jpg"><img src="assets/posters/newspaper.jpg" alt="Overflow of thoughts, newsprint poster" loading="eager" draggable="false"></button><figcaption>Overflow of thoughts, newsprint</figcaption></figure>
+            </div>
+            <div class="cl-hprog" aria-hidden="true"><span id="clProg"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cl-section" id="doodles">
+        <div class="cl-wrap"><h2>Doodles</h2></div>
+        <div class="cl-drifts" id="clDrifts">
+          <ul class="cl-drift" data-dir="1">
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003353.png"><img src="assets/doodle/Frame%201000003353.png" alt="Doodle 1" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003354.jpg"><img src="assets/doodle/Frame%201000003354.jpg" alt="Doodle 2" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003355.jpg"><img src="assets/doodle/Frame%201000003355.jpg" alt="Doodle 3" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003356.jpg"><img src="assets/doodle/Frame%201000003356.jpg" alt="Doodle 4" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003357.jpg"><img src="assets/doodle/Frame%201000003357.jpg" alt="Doodle 5" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003358.jpg"><img src="assets/doodle/Frame%201000003358.jpg" alt="Doodle 6" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003359.jpg"><img src="assets/doodle/Frame%201000003359.jpg" alt="Doodle 7" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003360.jpg"><img src="assets/doodle/Frame%201000003360.jpg" alt="Doodle 8" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003361.jpg"><img src="assets/doodle/Frame%201000003361.jpg" alt="Doodle 9" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003362.jpg"><img src="assets/doodle/Frame%201000003362.jpg" alt="Doodle 10" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003363.jpg"><img src="assets/doodle/Frame%201000003363.jpg" alt="Doodle 11" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003364.jpg"><img src="assets/doodle/Frame%201000003364.jpg" alt="Doodle 12" loading="lazy" draggable="false"></button></li>
+          </ul>
+          <ul class="cl-drift" data-dir="-1">
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003365.jpg"><img src="assets/doodle/Frame%201000003365.jpg" alt="Doodle 13" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003366.jpg"><img src="assets/doodle/Frame%201000003366.jpg" alt="Doodle 14" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003367.jpg"><img src="assets/doodle/Frame%201000003367.jpg" alt="Doodle 15" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003368.jpg"><img src="assets/doodle/Frame%201000003368.jpg" alt="Doodle 16" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003369.jpg"><img src="assets/doodle/Frame%201000003369.jpg" alt="Doodle 17" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003370.jpg"><img src="assets/doodle/Frame%201000003370.jpg" alt="Doodle 18" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003371.jpg"><img src="assets/doodle/Frame%201000003371.jpg" alt="Doodle 19" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003372.jpg"><img src="assets/doodle/Frame%201000003372.jpg" alt="Doodle 20" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003373.jpg"><img src="assets/doodle/Frame%201000003373.jpg" alt="Doodle 21" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003374.jpg"><img src="assets/doodle/Frame%201000003374.jpg" alt="Doodle 22" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003375.jpg"><img src="assets/doodle/Frame%201000003375.jpg" alt="Doodle 23" loading="lazy" draggable="false"></button></li>
+            <li><button type="button" class="cl-open" data-group="doodles" data-full="assets/doodle/Frame%201000003376.jpg"><img src="assets/doodle/Frame%201000003376.jpg" alt="Doodle 24" loading="lazy" draggable="false"></button></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cl-section cl-dark" id="photography">
+        <div class="cl-wrap">
+          <h2>Photography</h2>
+          <div class="cl-columns">
+          <div class="cl-col" data-speed="0.04"><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003395.jpg"><img src="assets/Photography/Frame%201000003395.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003397.jpg"><img src="assets/Photography/Frame%201000003397.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003404.jpg"><img src="assets/Photography/Frame%201000003404.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button></div>
+          <div class="cl-col" data-speed="-0.06"><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003398.jpg"><img src="assets/Photography/Frame%201000003398.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003396.jpg"><img src="assets/Photography/Frame%201000003396.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003408.jpg"><img src="assets/Photography/Frame%201000003408.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button></div>
+          <div class="cl-col" data-speed="0.08"><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003403.jpg"><img src="assets/Photography/Frame%201000003403.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003400.jpg"><img src="assets/Photography/Frame%201000003400.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open" data-group="photos" data-full="assets/Photography/Frame%201000003407.jpg"><img src="assets/Photography/Frame%201000003407.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button></div>
+          </div>
+          <button type="button" class="cl-open cl-hidden" data-group="photos" data-full="assets/Photography/Frame%201000003399.jpg"><img src="assets/Photography/Frame%201000003399.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open cl-hidden" data-group="photos" data-full="assets/Photography/Frame%201000003401.jpg"><img src="assets/Photography/Frame%201000003401.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open cl-hidden" data-group="photos" data-full="assets/Photography/Frame%201000003402.jpg"><img src="assets/Photography/Frame%201000003402.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open cl-hidden" data-group="photos" data-full="assets/Photography/Frame%201000003405.jpg"><img src="assets/Photography/Frame%201000003405.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open cl-hidden" data-group="photos" data-full="assets/Photography/Frame%201000003406.jpg"><img src="assets/Photography/Frame%201000003406.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open cl-hidden" data-group="photos" data-full="assets/Photography/Frame%201000003409.jpg"><img src="assets/Photography/Frame%201000003409.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button><button type="button" class="cl-open cl-hidden" data-group="photos" data-full="assets/Photography/Frame%201000003410.jpg"><img src="assets/Photography/Frame%201000003410.jpg" alt="Mobile photograph" loading="lazy" draggable="false"></button>
+          <button type="button" class="cl-more" id="clAllPhotos">View all 16 photos</button>
+        </div>
+      </section>
+
+      <section class="cl-section cl-paper" id="concepts">
+        <div class="cl-wrap">
+          <h2>Passion Projects</h2>
+          <ul class="cl-list cl-list-preview">
+          <li><a class="cl-row" href="https://www.behance.net/gallery/209514921/Plant-Diagnosis-App-Design" target="_blank" rel="noopener" data-preview="assets/passion_leafix.png"><img src="assets/passion_leafix.png" alt="" loading="lazy"><span class="cl-row-name">Leafix</span><span class="cl-row-note">Mobile app design</span></a></li>
+          <li><a class="cl-row" href="https://www.behance.net/gallery/204039809/Responsive-Landing-Page" target="_blank" rel="noopener" data-preview="assets/passion_link.png"><img src="assets/passion_link.png" alt="" loading="lazy"><span class="cl-row-name">Link</span><span class="cl-row-note">SaaS landing page</span></a></li>
+          <li><a class="cl-row" href="https://www.behance.net/gallery/199282045/Creative-Digital-Agency-Website-Design" target="_blank" rel="noopener" data-preview="assets/passion_digitalara.png"><img src="assets/passion_digitalara.png" alt="" loading="lazy"><span class="cl-row-name">DigitalAra</span><span class="cl-row-note">Agency website</span></a></li>
+          <li><a class="cl-row" href="https://www.behance.net/gallery/196325887/UIUX-Case-Study-for-Petcare-Website" target="_blank" rel="noopener" data-preview="assets/passion_petzone.png"><img src="assets/passion_petzone.png" alt="" loading="lazy"><span class="cl-row-name">PetZone</span><span class="cl-row-note">Pet care website</span></a></li>
+          <li><a class="cl-row" href="https://github.com/Krishnaabanerjee/ReactVotingAppByKb" target="_blank" rel="noopener" data-preview="assets/passion_voting.png"><img src="assets/passion_voting.png" alt="" loading="lazy"><span class="cl-row-name">Voting system</span><span class="cl-row-note">Built with React</span></a></li>
+          </ul>
+          <img class="cl-float" id="clFloat" alt="">
+        </div>
+      </section>
+
+      <section class="cl-section" id="writing">
+        <div class="cl-wrap">
+          <h2>Blogs</h2>
+          <ul class="cl-deck" id="clDeck">
+            <li class="cl-post">
+              <a class="cl-post-card" href="blank-screen-problem.html">
+                <img src="assets/blogs/1.png" alt="" loading="lazy">
+                <span class="cl-post-title">The blank screen problem</span>
+                <span class="cl-post-date">June 2026</span>
+              </a>
+              <span class="cl-post-tag">4 min read</span>
+            </li>
+            <li class="cl-post">
+              <a class="cl-post-card" href="https://medium.com/@banerjeekb/the-cost-of-skipping-wireframes-a-lesson-from-my-ui-ux-internship-205ca12befcc" target="_blank" rel="noopener">
+                <img src="assets/blogs/2.png" alt="" loading="lazy">
+                <span class="cl-post-title">The cost of skipping wireframes</span>
+                <span class="cl-post-date">June 2025</span>
+              </a>
+              <span class="cl-post-tag">3 min read</span>
+            </li>
+            <li class="cl-post">
+              <a class="cl-post-card" href="https://medium.com/@banerjeekb/why-i-chose-to-learn-ui-ux-over-frontend-development-my-personal-journey-8451941482ac" target="_blank" rel="noopener">
+                <img src="assets/blogs/3.png" alt="" loading="lazy">
+                <span class="cl-post-title">Why I chose UI/UX over frontend</span>
+                <span class="cl-post-date">June 2024</span>
+              </a>
+              <span class="cl-post-tag">3 min read</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-section" id="footer">
+      <div class="footer-container">
+
+        <!-- Top Row: Links and Description -->
+        <div class="footer-top-row">
+          <!-- Left Column: Links -->
+          <div class="footer-links-col">
+            <div class="footer-links">
+              <a href="mailto:banerjeekrishnaaa35@gmail.com" class="footer-link">EMAIL</a>
+              <a href="https://www.linkedin.com/in/krishna-banerjee-384554218" target="_blank"
+                class="footer-link">LINKEDIN</a>
+              <a href="https://www.behance.net/krishnabanerjee" target="_blank" class="footer-link">BEHANCE</a>
+              <a href="https://instagram.com/kryzen_ui_ux" target="_blank" class="footer-link">@KRYZEN_UI_UX</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Paragraph -->
+          <div class="footer-desc-col">
+            <p class="footer-description">Open to freelance projects and full-time UI/UX roles. If you have a product
+              that needs better design thinking then reach out.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Heading (Full Width for 2-row layout) -->
+        <div class="footer-heading-row">
+          <h2 class="footer-heading">Let's build something <br>worth using.</h2>
+        </div>
+
+        <!-- Giant Star Graphic (absolutely positioned behind/cropped) -->
+        <div class="footer-star-wrap">
+          <svg viewBox="0 0 200 200" class="footer-star-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon
+              points="100,10 113.8,66.2 163.6,36.4 133.8,86.2 190,100 133.8,113.8 163.6,163.6 113.8,133.8 100,190 86.2,133.8 36.4,163.6 66.2,113.8 10,100 66.2,86.2 36.4,36.4 86.2,66.2"
+              fill="#B7E900" />
+          </svg>
+        </div>
+
+        <!-- Bottom Metadata Bar -->
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 Krishna Banerjee. Designed in Figma.</p>
+          <p class="footer-location">West Bengal, India · Open to Remote</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <div class="chatbot-widget">
+      <!-- Hover Tooltip -->
+      <div class="chatbot-tooltip">Ask Krishna's AI Assistant</div>
+
+      <!-- Chat Toggle Trigger -->
+      <button class="chatbot-toggle magnetic" id="chatToggle" aria-label="Open chat assistant">
+        <div class="bot-icon-wrapper">
+          <svg class="bot-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+        <span class="pulse-ring"></span>
+        <span class="chat-badge-dot"></span>
+      </button>
+
+      <!-- Chat Drawer -->
+      <div class="chatbot-drawer" id="chatDrawer">
+
+        <!-- Header -->
+        <div class="chat-header">
+          <div class="bot-avatar">
+            <span class="avatar-dot"></span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+              <circle cx="12" cy="5" r="2"></circle>
+              <path d="M12 7v4"></path>
+              <line x1="8" y1="16" x2="8" y2="16.01"></line>
+              <line x1="16" y1="16" x2="16" y2="16.01"></line>
+            </svg>
+          </div>
+          <div class="header-info">
+            <h4>KB Assistant</h4>
+            <span class="status-online">Online</span>
+          </div>
+          <button class="chat-close-btn magnetic" id="chatClose" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Chat History -->
+        <div class="chat-messages" id="chatMessages">
+          <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Predefined Quick Queries -->
+        <div class="chat-quick-queries" id="quickQueries">
+          <button class="quick-btn" data-query="Who is Krishna?">About Krishna</button>
+          <button class="quick-btn" data-query="What services do you offer?">Services</button>
+          <button class="quick-btn" data-query="Are you available for hiring?">Availability</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+          <textarea id="chatInput" rows="1" placeholder="Type a message..."
+            aria-label="Message to assistant"></textarea>
+          <button class="chat-send-btn magnetic" id="chatSend" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cl-lightbox" id="clLightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <img id="clLightImg" alt="">
+    <button type="button" class="cl-close" data-act="close" aria-label="Close">&times;</button>
+    <button type="button" class="cl-prev" data-act="prev" aria-label="Previous image">&larr;</button>
+    <button type="button" class="cl-next" data-act="next" aria-label="Next image">&rarr;</button>
+  </div>
+
+  <script src="src/cursor.js?v=2027-13"></script>
+  <script src="src/parallax.js?v=2027-7"></script>
+  <script src="src/chatbot.js?v=2027-1"></script>
+  <script src="src/creative-lab.js?v=8"></script>
+</body>
+
+</html>

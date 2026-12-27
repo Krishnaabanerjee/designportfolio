@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Krishna Banerjee</title>
+  <meta name="description"
+    content="Portfolio of Krishna Banerjee, a UI/UX Designer who designs things that feel obvious to use. Available for full time roles & freelance projects.">
+
+  <!-- SEO & Open Graph Metadata -->
+  <meta property="og:title" content="Krishna Banerjee — Creative UI/UX Designer & Developer">
+  <meta property="og:description"
+    content="Portfolio of Krishna Banerjee, a UI/UX Designer who designs things that feel obvious to use.">
+  <meta property="og:type" content="website">
+
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@400;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="src/style.css?v=2027-58">
+  <link rel="stylesheet" href="src/about.css?v=13">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+
+<body>
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor" id="customCursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-text"></span>
+  </div>
+
+  <!-- Tech Design Grid Overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- Main Container -->
+  <div class="page-container">
+
+    <!-- Navigation Header -->
+    <header class="header">
+      <a href="index.html#home" class="logo magnetic">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </span>
+        <span class="logo-text">Krishna Banerjee</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html#projects" class="nav-link magnetic">Explore Projects</a>
+        <a href="about.html" class="nav-link magnetic" aria-current="page">About Me</a>
+        <a href="creative-lab.html" class="nav-link magnetic">Creative Lab</a>
+        <a href="resume.html" class="nav-link magnetic">Resume</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="#footer" class="btn btn-connect magnetic">Let's Connect</a>
+      </div>
+
+      <!-- Responsive Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="drawer-nav">
+        <a href="index.html#projects" class="drawer-link">Explore Projects</a>
+        <a href="about.html" class="drawer-link">About Me</a>
+        <a href="creative-lab.html" class="drawer-link">Creative Lab</a>
+        <a href="resume.html" class="drawer-link">Resume</a>
+        <a href="#footer" class="drawer-link drawer-btn">Let's Connect</a>
+      </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+      <section class="about-section about-page" id="about">
+        <div class="about-container">
+          <div class="about-grid">
+            <!-- Left Column: Biography & Stats -->
+            <div class="about-left">
+              <h2 class="about-title">I started as a developer.<br><span class="about-title-accent">I stayed for design.</span></h2>
+              <div class="about-bio">
+                <p>I'm a <strong>product and UI/UX designer</strong> who knows <strong>vibe coding</strong> and loves to
+                  do creative experiments. I started out in Computer Science, but while building frontend interfaces I
+                  realized I cared more about <strong>why the button went there than how to code it</strong>, and that
+                  pushed me into design.</p>
+                <p>That curiosity took me through many late nights of self-learning to a <strong>UI/UX
+                  internship</strong> at The Sales Studio, where I shipped UI for a PWA, a SaaS platform and a content
+                  product. It made me want to go deeper, so I followed it with a <strong>Diploma in UX/UI
+                  Design</strong> at EDIT Institute.</p>
+                <p>Alongside design, I'm co-founding <strong>PixelToPart</strong>, a 3D printing venture, building my
+                  own brand <strong>Kryzen</strong> and doing an online <strong>MCA</strong> at Manipal University. I'm open to <strong>remote roles and freelance projects</strong>.</p>
+              </div>
+            </div>
+
+            <!-- Right Column: Interactive ID Card Mockup & Stats Grid -->
+            <div class="about-right">
+              <div class="id-card-trigger-zone" id="idCardTrigger">
+                <!-- Suspended Photo Assembly (Drops from top boundary of section) -->
+                <div class="id-card-assembly" id="idCardAssembly">
+                  <div class="badge-system-wrapper">
+                    <!-- Starburst Background Graphic (Behind glass backing) -->
+                    <div class="about-star-wrapper">
+                      <svg class="about-star-graphic" viewBox="0 0 100 100">
+                        <polygon points="50,0 54,38 90,30 58,48 80,80 50,56 20,80 42,48 10,30 46,38" fill="#5E1EE7" />
+                      </svg>
+                    </div>
+
+                    <!-- Layer 1: Slightly Rotated Frosted Glass backing card (Under photo) -->
+                    <div class="badge-glass-backing"></div>
+
+                    <!-- Layer 2: Front Photo Card (Rounded corners & border) -->
+                    <div class="about-photo-card">
+                      <img src="assets/about_portrait.jpg" alt="Krishna Banerjee Portrait">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Infinite Skills Marquee -->
+          <div class="skills-marquee-container">
+            <div class="marquee-track">
+              <!-- Set 1 -->
+              <div class="marquee-slide">
+                <div class="skill-logo-wrap magnetic" data-name="Figma">
+                  <img src="assets/logo/image 35.png" class="skill-logo-img" alt="Figma">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Notion">
+                  <img src="assets/logo/image 32.png" class="skill-logo-img" alt="Notion">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="ChatGPT">
+                  <img src="assets/logo/image 29.png" class="skill-logo-img" alt="ChatGPT">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Claude">
+                  <img src="assets/logo/image 37.png" class="skill-logo-img" alt="Claude">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Claude Code">
+                  <img src="assets/logo/claude-code.svg" class="skill-logo-img skill-logo-cc" alt="Claude Code">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Antigravity">
+                  <img src="assets/logo/image 40.png" class="skill-logo-img" alt="Antigravity">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="ibis Paint">
+                  <img src="assets/logo/image 38.png" class="skill-logo-img" alt="ibis Paint">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Photopea">
+                  <img src="assets/logo/image 36.png" class="skill-logo-img" alt="Photopea">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Canva">
+                  <img src="assets/logo/image 39.png" class="skill-logo-img skill-logo-canva" alt="Canva">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Krita">
+                  <img src="assets/logo/krita.png" class="skill-logo-img" alt="Krita">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Procreate">
+                  <img src="assets/logo/procreate.png" class="skill-logo-img" alt="Procreate">
+                </div>
+              </div>
+
+              <!-- Set 2 (Identical Duplicate for infinite seamless scroll) -->
+              <div class="marquee-slide">
+                <div class="skill-logo-wrap magnetic" data-name="Figma">
+                  <img src="assets/logo/image 35.png" class="skill-logo-img" alt="Figma">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Notion">
+                  <img src="assets/logo/image 32.png" class="skill-logo-img" alt="Notion">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="ChatGPT">
+                  <img src="assets/logo/image 29.png" class="skill-logo-img" alt="ChatGPT">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Claude">
+                  <img src="assets/logo/image 37.png" class="skill-logo-img" alt="Claude">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Claude Code">
+                  <img src="assets/logo/claude-code.svg" class="skill-logo-img skill-logo-cc" alt="Claude Code">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Antigravity">
+                  <img src="assets/logo/image 40.png" class="skill-logo-img" alt="Antigravity">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="ibis Paint">
+                  <img src="assets/logo/image 38.png" class="skill-logo-img" alt="ibis Paint">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Photopea">
+                  <img src="assets/logo/image 36.png" class="skill-logo-img" alt="Photopea">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Canva">
+                  <img src="assets/logo/image 39.png" class="skill-logo-img skill-logo-canva" alt="Canva">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Krita">
+                  <img src="assets/logo/krita.png" class="skill-logo-img" alt="Krita">
+                </div>
+                <div class="skill-logo-wrap magnetic" data-name="Procreate">
+                  <img src="assets/logo/procreate.png" class="skill-logo-img" alt="Procreate">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="ab-story" id="story">
+        <div class="ab-wrap">
+          <h2>The long way here.</h2>
+          <p class="ab-sub">A Computer Science graduate who kept moving closer to the user.</p>
+          <div class="ab-steps-wrap" id="abSteps">
+          <span class="ab-line" aria-hidden="true"><span id="abLineFill"></span></span>
+          <ol class="ab-steps">
+            <li class="ab-step">
+              <span class="ab-when">2019–20</span>
+              <div class="ab-what">
+                <h3>Creative Direction & Social Media</h3>
+                <p>Led the creative side and social media for a series in my hometown by a director who’d studied film in Mumbai. Lockdown cancelled the shoot before it came out.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">2020</span>
+              <div class="ab-what">
+                <h3>Computer Science &amp; Frontend</h3>
+                <p>Finished my BSc, taught myself frontend and started a YouTube channel for thoughts that bloom out of nowhere.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">Jun 2021</span>
+              <div class="ab-what">
+                <h3>Client Relationship Officer</h3>
+                <p>An introvert selling insurance one on one at Bajaj Capital, praised by managers, and it paid my very first salary.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">2021–22</span>
+              <div class="ab-what">
+                <h3>Levelling Up the Code</h3>
+                <p>Joined Newton School’s web development course and kept building projects.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">Jun 2023</span>
+              <div class="ab-what">
+                <h3>SEO Intern</h3>
+                <p>My first remote role, at Digital Piloto. The whole team was warm and supportive, and HR, my manager and seniors genuinely looked out for me.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">Aug–Nov 2023</span>
+              <div class="ab-what">
+                <h3>Content Writer &amp; Developer</h3>
+                <p>Academic writing, a frontend task and a few Wix websites at WisdomWords.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">Jan 2024</span>
+              <div class="ab-what">
+                <h3>Finding UI/UX</h3>
+                <p>I cared more about the design problem than the code. Then I found out that feeling had a name.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">2024–25</span>
+              <div class="ab-what">
+                <h3>UI/UX Intern</h3>
+                <p>Shipped UI for a PWA, a SaaS platform and a content product at The Sales Studio.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">2025</span>
+              <div class="ab-what">
+                <h3>Diploma in UI/UX Design</h3>
+                <p>Joined EDIT Institute to turn what I’d picked up on instinct into an actual process.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">2025</span>
+              <div class="ab-what">
+                <h3>Design Challenges &amp; Recognition</h3>
+                <p>Team lead at a Desinare designathon, featured in Best Work, and top 100 in Fontober.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">Jan 2026</span>
+              <div class="ab-what">
+                <h3>Leading a Design Team</h3>
+                <p>Led a 4-person team redesigning the Iraje PAM dashboard, from research to high-fidelity prototypes.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">2026</span>
+              <div class="ab-what">
+                <h3>AI Product Design</h3>
+                <p>Designing Kenn, an adaptive AI learning companion, as a passion project.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">2026</span>
+              <div class="ab-what">
+                <h3>Building My Own Thing</h3>
+                <p>Growing my design brand Kryzen, co-founding PixelToPart and doing an online MCA at Manipal University.</p>
+              </div>
+            </li>
+            <li class="ab-step">
+              <span class="ab-when">Now</span>
+              <div class="ab-what">
+                <h3>Still Curious, Still Building</h3>
+                <p>I’m a curious, creative person, always learning, building and experimenting.</p>
+              </div>
+            </li>
+          </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="ab-off" id="off-the-clock">
+        <div class="ab-wrap">
+          <h2>Off the clock.</h2>
+          <ul class="ab-chips" id="abChips">
+            <li style="--i: 0">Drawing</li>
+            <li style="--i: 1">Doodling</li>
+            <li style="--i: 2">Mobile photography</li>
+            <li style="--i: 3">Recording random moments</li>
+            <li style="--i: 4">Making videos</li>
+            <li style="--i: 5">Cycling</li>
+            <li style="--i: 6">Mountains</li>
+            <li style="--i: 7">Trekking</li>
+            <li style="--i: 8">Reading fiction</li>
+            <li style="--i: 9">Reading non-fiction</li>
+            <li style="--i: 10">Writing</li>
+            <li style="--i: 11">Anime</li>
+            <li style="--i: 12">Time with myself</li>
+          </ul>
+          <a href="creative-lab.html" class="ab-lab-link magnetic">See some of it in my creative lab <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-section" id="footer">
+      <div class="footer-container">
+
+        <!-- Top Row: Links and Description -->
+        <div class="footer-top-row">
+          <!-- Left Column: Links -->
+          <div class="footer-links-col">
+            <div class="footer-links">
+              <a href="mailto:banerjeekrishnaaa35@gmail.com" class="footer-link">EMAIL</a>
+              <a href="https://www.linkedin.com/in/krishna-banerjee-384554218" target="_blank"
+                class="footer-link">LINKEDIN</a>
+              <a href="https://www.behance.net/krishnabanerjee" target="_blank" class="footer-link">BEHANCE</a>
+              <a href="https://instagram.com/kryzen_ui_ux" target="_blank" class="footer-link">@KRYZEN_UI_UX</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Paragraph -->
+          <div class="footer-desc-col">
+            <p class="footer-description">Open to freelance projects and full-time UI/UX roles. If you have a product
+              that needs better design thinking then reach out.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Heading (Full Width for 2-row layout) -->
+        <div class="footer-heading-row">
+          <h2 class="footer-heading">Let's build something <br>worth using.</h2>
+        </div>
+
+        <!-- Giant Star Graphic (absolutely positioned behind/cropped) -->
+        <div class="footer-star-wrap">
+          <svg viewBox="0 0 200 200" class="footer-star-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon
+              points="100,10 113.8,66.2 163.6,36.4 133.8,86.2 190,100 133.8,113.8 163.6,163.6 113.8,133.8 100,190 86.2,133.8 36.4,163.6 66.2,113.8 10,100 66.2,86.2 36.4,36.4 86.2,66.2"
+              fill="#B7E900" />
+          </svg>
+        </div>
+
+        <!-- Bottom Metadata Bar -->
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 Krishna Banerjee. Designed in Figma.</p>
+          <p class="footer-location">West Bengal, India · Open to Remote</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Interactive AI Chatbot Widget -->
+    <div class="chatbot-widget">
+      <!-- Hover Tooltip -->
+      <div class="chatbot-tooltip">Ask Krishna's AI Assistant</div>
+
+      <!-- Chat Toggle Trigger -->
+      <button class="chatbot-toggle magnetic" id="chatToggle" aria-label="Open chat assistant">
+        <div class="bot-icon-wrapper">
+          <svg class="bot-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+        <span class="pulse-ring"></span>
+        <span class="chat-badge-dot"></span>
+      </button>
+
+      <!-- Chat Drawer -->
+      <div class="chatbot-drawer" id="chatDrawer">
+
+        <!-- Header -->
+        <div class="chat-header">
+          <div class="bot-avatar">
+            <span class="avatar-dot"></span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+              <circle cx="12" cy="5" r="2"></circle>
+              <path d="M12 7v4"></path>
+              <line x1="8" y1="16" x2="8" y2="16.01"></line>
+              <line x1="16" y1="16" x2="16" y2="16.01"></line>
+            </svg>
+          </div>
+          <div class="header-info">
+            <h4>KB Assistant</h4>
+            <span class="status-online">Online</span>
+          </div>
+          <button class="chat-close-btn magnetic" id="chatClose" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Chat History -->
+        <div class="chat-messages" id="chatMessages">
+          <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Predefined Quick Queries -->
+        <div class="chat-quick-queries" id="quickQueries">
+          <button class="quick-btn" data-query="Who is Krishna?">About Krishna</button>
+          <button class="quick-btn" data-query="What services do you offer?">Services</button>
+          <button class="quick-btn" data-query="Are you available for hiring?">Availability</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+          <textarea id="chatInput" rows="1" placeholder="Type a message..."
+            aria-label="Message to assistant"></textarea>
+          <button class="chat-send-btn magnetic" id="chatSend" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- NDA Toast Notification -->
+  <div class="nda-toast" id="ndaToast">
+    <div class="nda-toast-lock">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+      </svg>
+    </div>
+    <span>This project is NDA protected and cannot be viewed.</span>
+  </div>
+
+  <!-- Interactive JavaScript Scripts -->
+  <script src="src/cursor.js?v=2027-13"></script>
+  <script src="src/parallax.js?v=2027-7"></script>
+  <script src="src/chatbot.js?v=2027-1"></script>
+  <script src="src/about.js?v=7"></script>
+
+</body>
+
+</html>

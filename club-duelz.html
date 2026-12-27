@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Duelz: grassroots football app case study — Krishna Banerjee</title>
+  <meta name="description" content="Club Duelz, a one-handed, outdoor-friendly match scoring app for local football players in India.">
+
+  <!-- SEO & Open Graph Metadata -->
+  <meta property="og:title" content="Club Duelz: grassroots football app case study — Krishna Banerjee">
+  <meta property="og:description" content="Club Duelz, a one-handed, outdoor-friendly match scoring app for local football players in India.">
+  <meta property="og:type" content="article">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@400;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="src/style.css?v=2027-58">
+  <link rel="stylesheet" href="src/case-study.css?v=5">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+
+<body class="cs-page" style="--cs-accent: #BE491E;">
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor" id="customCursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-text"></span>
+  </div>
+
+  <!-- Tech Design Grid Overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- Main Container -->
+  <div class="page-container">
+
+    <!-- Navigation Header -->
+    <header class="header">
+      <a href="index.html#home" class="logo magnetic">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </span>
+        <span class="logo-text">Krishna Banerjee</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html#projects" class="nav-link magnetic">Explore Projects</a>
+        <a href="about.html" class="nav-link magnetic">About Me</a>
+        <a href="creative-lab.html" class="nav-link magnetic">Creative Lab</a>
+        <a href="resume.html" class="nav-link magnetic">Resume</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="#footer" class="btn btn-connect magnetic">Let's Connect</a>
+      </div>
+
+      <!-- Responsive Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="drawer-nav">
+        <a href="index.html#projects" class="drawer-link">Explore Projects</a>
+        <a href="about.html" class="drawer-link">About Me</a>
+        <a href="creative-lab.html" class="drawer-link">Creative Lab</a>
+        <a href="resume.html" class="drawer-link">Resume</a>
+        <a href="#footer" class="drawer-link drawer-btn">Let's Connect</a>
+      </nav>
+    </div>
+
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero -->
+      <section class="cs-hero">
+        <div class="cs-wrap">
+          <a href="index.html#projects" class="cs-back magnetic"><span aria-hidden="true">←</span> All projects</a>
+          <p class="cs-meta"><span class="cs-num">05</span><span>Sports app, 5-day designathon</span><span>2025</span></p>
+          <h1 class="cs-title">Club Duelz</h1>
+          <p class="cs-pitch">A real-time match manager for local football players in India: score the game from the sidelines without looking away for long.</p>
+          <div class="cs-actions">
+            <a href="https://www.figma.com/proto/Y42kDb5FlcrVFuJRGf5bdu/Untitled?node-id=1-2289&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A2289" target="_blank" rel="noopener noreferrer" class="cs-btn magnetic">Try the prototype <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+            <a href="https://www.behance.net/gallery/231325539/Club-Duelz-Designathon-Project" target="_blank" rel="noopener noreferrer" class="cs-link">View on Behance ↗</a>
+          </div>
+          <dl class="cs-facts">
+            <div><dt>Role</dt><dd>Team lead · Branding, UX, UI</dd></div>
+            <div><dt>Team</dt><dd>Pathfinders · Team of 4</dd></div>
+            <div><dt>Event</dt><dd>Design Fusion Season 2 · 5 days</dd></div>
+            <div><dt>Recognition</dt><dd>Featured in Best Work</dd></div>
+          </dl>
+          <div class="cs-cover" style="background:#2A3A54;"><img src="assets/case-studies/club-duelz/hero.webp" alt="Club Duelz brand tiles: app icon, tagline and the home screen on a phone" width="1600" height="1084"></div>
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap cs-two">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Project overview</p>
+            <h2 class="cs-h2">Local football had no scoreboard.</h2>
+            <p class="cs-text">Professional football gets all the attention on global apps. The people playing on local grounds had no simple, quick and reliable way to <strong>track their matches, record their stats and get recognised for their skills</strong> in one place.</p>
+            <p class="cs-text">Club Duelz is a simple, quick and intuitive mobile app that lets you record what's happening on the pitch while you're standing right there on the sidelines.</p>
+          </div>
+          <div class="cs-reveal">
+            <p class="cs-quote is-green" style="margin-top:0;">Simple, easy, quick, reliable, enjoyable: a mobile-first scoring app.</p>
+            <div class="cs-stats is-plain" style="margin-top:1rem;">
+              <div class="cs-stat"><b>20+</b><span>outdoor-friendly screens, optimised for one hand</span></div>
+              <div class="cs-stat"><b>4</b><span>scoring panel variations for different users</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Challenge + what we did -->
+      <section class="cs-section">
+        <div class="cs-wrap cs-two">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Challenge</p>
+            <h2 class="cs-h2">Score a live game without missing it.</h2>
+            <p class="cs-text">Design a real, outdoor-friendly mobile app that helps grassroots football track a game fast and easily, without confusion or a long chain of taps.</p>
+          </div>
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">What we did</p>
+            <ul class="cs-checks">
+              <li>Studied how grassroots football works on the ground</li>
+              <li>Interviewed players, scorers and event organisers</li>
+              <li>Found out how stressful live scoring is without the right tools</li>
+              <li>Sketched clear, intuitive mobile wireframes</li>
+              <li>Designed 4 variations of a scoring panel for different user types</li>
+              <li>Designed and prototyped a fast, visual match creation flow</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screens -->
+      <section class="cs-section is-dark">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">Solution-driven screens</p>
+            <h2 class="cs-h2">Built for a thumb, in sunlight, mid-match.</h2>
+          </div>
+
+          <div class="cs-feature cs-reveal">
+            <div class="cs-feature-media is-phones"><img src="assets/case-studies/club-duelz/screen-live.webp" alt="Home screen with live, upcoming and past matches" loading="lazy" width="412" height="917"><img src="assets/case-studies/club-duelz/screen-login.webp" alt="Login screen" loading="lazy" width="412" height="917"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Home screen</span>
+              <h3>Every match, one swipe away</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><ul><li>Scrollable cards show several matches smoothly, with quick view and edit actions</li><li>Live, Upcoming and Past filters for quick access</li><li>A search bar for any match or player</li><li>The theme toggle sits on top, since the app is used outdoors</li><li>A clear Create Match button, and an AI icon for real-time match updates</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature is-reverse cs-reveal">
+            <div class="cs-feature-media is-phones"><img src="assets/case-studies/club-duelz/screen-match1.webp" alt="Create new match form" loading="lazy" width="412" height="917"><img src="assets/case-studies/club-duelz/screen-match2.webp" alt="Match time and players with preset options" loading="lazy" width="412" height="917"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Match creation</span>
+              <h3>Set up a match before the warm-up ends</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><ul><li>Visual scoring-type cards you can swipe through</li><li>Simple inputs for team names, plus Google Maps or a dropdown for the turf</li><li>Match fee input, and a checkbox if the turf is already booked</li><li>Preset time slots and "today / weekend" dates, with custom options for flexibility</li></ul></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>Big confirm buttons sit at the bottom of every step, within thumb reach, so the whole flow works one-handed.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature cs-reveal">
+            <div class="cs-feature-media is-phones"><img src="assets/case-studies/club-duelz/screen-players.webp" alt="Player management with a football pitch graphic" loading="lazy" width="412" height="917"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Player management</span>
+              <h3>Drag players onto the pitch</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><ul><li>Drag and drop players into position, quick for any user</li><li>Add a new player whenever needed</li><li>Invite players with a single generated code they can copy</li><li>A playground graphic makes team setup fun</li><li>Save &amp; Continue sits at the bottom for thumb reach</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature is-reverse cs-reveal">
+            <div class="cs-feature-media is-phones"><img src="assets/case-studies/club-duelz/screen-panel1.webp" alt="Basic scoring panel with timer and player list" loading="lazy" width="412" height="983"><img src="assets/case-studies/club-duelz/screen-panel4.webp" alt="Advanced scoring panel with all action buttons" loading="lazy" width="412" height="1134"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Scoring panels</span>
+              <h3>Four panels, from "just manage" to full stats</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><ul><li>A big digital timer with start, pause, resume and stop</li><li>Match status and settings always visible</li><li>Swipe between teams; swipe a player left to remove, right to edit</li><li>Each player shows their actions: goal, assist and more</li><li>Undo mistakes, record the match, and end it with one button</li></ul></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>Not every match needs stats. The panels go from "manage only" (players, payments and turf) through basic and standard to an advanced panel where every action is one tap, so scoring stays quick even while watching.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual design -->
+      <section class="cs-section">
+        <div class="cs-wrap">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Colours and typography</p>
+            <h2 class="cs-h2">Dark, warm and readable on a sunny pitch.</h2>
+            <p class="cs-text">We followed Material 3 guidelines on a balanced 4-column mobile grid with 16px margins and gutters.</p>
+          </div>
+          <div class="cs-swatches cs-reveal">
+            <div class="cs-swatch"><i style="--c:#BE491E"></i><span>#BE491E<small>Primary</small></span></div>
+            <div class="cs-swatch"><i style="--c:#BF2B1F"></i><span>#BF2B1F<small>Alert</small></span></div>
+            <div class="cs-swatch"><i style="--c:#2A3A54"></i><span>#2A3A54<small>Navy</small></span></div>
+            <div class="cs-swatch"><i style="--c:#191C23"></i><span>#191C23<small>Dark surface</small></span></div>
+            <div class="cs-swatch"><i style="--c:#FBFBFB"></i><span>#FBFBFB<small>Light</small></span></div>
+          </div>
+          <div class="cs-type cs-reveal" style="font-family: 'DM Sans', var(--font-main);">
+            <b>DM Sans</b>
+            <ul><li>Regular</li><li>Medium</li><li>Semibold</li></ul>
+          </div>
+          <figure class="cs-figure is-flat cs-reveal"><img src="assets/case-studies/club-duelz/prototype.webp" alt="Figma prototype connections across all screens" loading="lazy" width="1600" height="785"><figcaption>The full prototype in Figma.</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- Outcome -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap cs-two">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">What we got</p>
+            <ul class="cs-checks">
+              <li>A digital home for grassroots football players</li>
+              <li>A mobile-first scoring panel that needs minimal actions</li>
+              <li>Instantly clear which player took which action</li>
+              <li>Quick registration for multiple events</li>
+              <li>Undo for fixing mistakes</li>
+              <li>Scoring without looking away from the game for long</li>
+            </ul>
+          </div>
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Learnings</p>
+            <h2 class="cs-h3">Research isn't a step. It shaped the whole design.</h2>
+            <p class="cs-text">Talking to real users showed us the difference between what we thought they needed and what they actually face on the ground. Even a simple feature like goal tracking makes a big difference when it's designed around the person holding the phone.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Behance + next project -->
+      <section class="cs-end">
+        <div class="cs-wrap cs-end-grid cs-reveal">
+          <div class="cs-behance">
+            <div>
+              <p class="cs-eyebrow">Full presentation</p>
+              <h2 class="cs-h3">Want every screen and slide?</h2>
+              <p>The complete case study lives on Behance, with all the high-fidelity screens.</p>
+            </div>
+            <a href="https://www.behance.net/gallery/231325539/Club-Duelz-Designathon-Project" target="_blank" rel="noopener noreferrer" class="cs-btn magnetic" style="align-self:flex-start;">View on Behance <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+          <a href="kenn.html" class="cs-next">
+            <div>
+              <small>Next project</small>
+              <strong>Kenn</strong>
+              <p>An AI learning companion that shows self-taught learners what to study next, and why.</p>
+            </div>
+            <span class="cs-next-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer class="footer-section" id="footer">
+      <div class="footer-container">
+
+        <!-- Top Row: Links and Description -->
+        <div class="footer-top-row">
+          <!-- Left Column: Links -->
+          <div class="footer-links-col">
+            <div class="footer-links">
+              <a href="mailto:banerjeekrishnaaa35@gmail.com" class="footer-link">EMAIL</a>
+              <a href="https://www.linkedin.com/in/krishna-banerjee-384554218" target="_blank"
+                class="footer-link">LINKEDIN</a>
+              <a href="https://www.behance.net/krishnabanerjee" target="_blank" class="footer-link">BEHANCE</a>
+              <a href="https://instagram.com/kryzen_ui_ux" target="_blank" class="footer-link">@KRYZEN_UI_UX</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Paragraph -->
+          <div class="footer-desc-col">
+            <p class="footer-description">Open to freelance projects and full-time UI/UX roles. If you have a product
+              that needs better design thinking then reach out.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Heading (Full Width for 2-row layout) -->
+        <div class="footer-heading-row">
+          <h2 class="footer-heading">Let's build something <br>worth using.</h2>
+        </div>
+
+        <!-- Giant Star Graphic (absolutely positioned behind/cropped) -->
+        <div class="footer-star-wrap">
+          <svg viewBox="0 0 200 200" class="footer-star-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon
+              points="100,10 113.8,66.2 163.6,36.4 133.8,86.2 190,100 133.8,113.8 163.6,163.6 113.8,133.8 100,190 86.2,133.8 36.4,163.6 66.2,113.8 10,100 66.2,86.2 36.4,36.4 86.2,66.2"
+              fill="#B7E900" />
+          </svg>
+        </div>
+
+        <!-- Bottom Metadata Bar -->
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 Krishna Banerjee. Designed in Figma.</p>
+          <p class="footer-location">West Bengal, India · Open to Remote</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Interactive AI Chatbot Widget -->
+    <div class="chatbot-widget">
+      <!-- Hover Tooltip -->
+      <div class="chatbot-tooltip">Ask Krishna's AI Assistant</div>
+
+      <!-- Chat Toggle Trigger -->
+      <button class="chatbot-toggle magnetic" id="chatToggle" aria-label="Open chat assistant">
+        <div class="bot-icon-wrapper">
+          <svg class="bot-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+        <span class="pulse-ring"></span>
+        <span class="chat-badge-dot"></span>
+      </button>
+
+      <!-- Chat Drawer -->
+      <div class="chatbot-drawer" id="chatDrawer">
+
+        <!-- Header -->
+        <div class="chat-header">
+          <div class="bot-avatar">
+            <span class="avatar-dot"></span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+              <circle cx="12" cy="5" r="2"></circle>
+              <path d="M12 7v4"></path>
+              <line x1="8" y1="16" x2="8" y2="16.01"></line>
+              <line x1="16" y1="16" x2="16" y2="16.01"></line>
+            </svg>
+          </div>
+          <div class="header-info">
+            <h4>KB Assistant</h4>
+            <span class="status-online">Online</span>
+          </div>
+          <button class="chat-close-btn magnetic" id="chatClose" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Chat History -->
+        <div class="chat-messages" id="chatMessages">
+          <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Predefined Quick Queries -->
+        <div class="chat-quick-queries" id="quickQueries">
+          <button class="quick-btn" data-query="Who is Krishna?">About Krishna</button>
+          <button class="quick-btn" data-query="What services do you offer?">Services</button>
+          <button class="quick-btn" data-query="Are you available for hiring?">Availability</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+          <textarea id="chatInput" rows="1" placeholder="Type a message..."
+            aria-label="Message to assistant"></textarea>
+          <button class="chat-send-btn magnetic" id="chatSend" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript Scripts -->
+  <script src="src/cursor.js?v=2027-13"></script>
+  <script src="src/parallax.js?v=2027-7"></script>
+  <script src="src/chatbot.js?v=2027-1"></script>
+  <script src="src/case-study.js?v=1"></script>
+
+</body>
+
+</html>

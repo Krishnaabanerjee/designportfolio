@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artistry Connect: 48-hour mobile app case study — Krishna Banerjee</title>
+  <meta name="description" content="Artistry Connect, a mobile app for artists to showcase work and collaborate, designed end to end in 48 hours.">
+
+  <!-- SEO & Open Graph Metadata -->
+  <meta property="og:title" content="Artistry Connect: 48-hour mobile app case study — Krishna Banerjee">
+  <meta property="og:description" content="Artistry Connect, a mobile app for artists to showcase work and collaborate, designed end to end in 48 hours.">
+  <meta property="og:type" content="article">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@400;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="src/style.css?v=2027-58">
+  <link rel="stylesheet" href="src/case-study.css?v=5">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+
+<body class="cs-page" style="--cs-accent: #3763D3;">
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor" id="customCursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-text"></span>
+  </div>
+
+  <!-- Tech Design Grid Overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- Main Container -->
+  <div class="page-container">
+
+    <!-- Navigation Header -->
+    <header class="header">
+      <a href="index.html#home" class="logo magnetic">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </span>
+        <span class="logo-text">Krishna Banerjee</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html#projects" class="nav-link magnetic">Explore Projects</a>
+        <a href="about.html" class="nav-link magnetic">About Me</a>
+        <a href="creative-lab.html" class="nav-link magnetic">Creative Lab</a>
+        <a href="resume.html" class="nav-link magnetic">Resume</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="#footer" class="btn btn-connect magnetic">Let's Connect</a>
+      </div>
+
+      <!-- Responsive Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="drawer-nav">
+        <a href="index.html#projects" class="drawer-link">Explore Projects</a>
+        <a href="about.html" class="drawer-link">About Me</a>
+        <a href="creative-lab.html" class="drawer-link">Creative Lab</a>
+        <a href="resume.html" class="drawer-link">Resume</a>
+        <a href="#footer" class="drawer-link drawer-btn">Let's Connect</a>
+      </nav>
+    </div>
+
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero -->
+      <section class="cs-hero">
+        <div class="cs-wrap">
+          <a href="index.html#projects" class="cs-back magnetic"><span aria-hidden="true">←</span> All projects</a>
+          <p class="cs-meta"><span class="cs-num">04</span><span>Mobile app, 48-hour sprint</span><span>2025</span></p>
+          <h1 class="cs-title">Artistry Connect</h1>
+          <p class="cs-pitch">A community app where artists showcase their work, discover peers and collaborate, designed end to end in 48 hours.</p>
+          <div class="cs-actions">
+            <a href="https://www.behance.net/gallery/232113433/Artistry-Connect-The-48-Hour-Design-Sprint" target="_blank" rel="noopener noreferrer" class="cs-btn magnetic">View on Behance <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+          <dl class="cs-facts">
+            <div><dt>Role</dt><dd>Solo UI/UX designer</dd></div>
+            <div><dt>Timeline</dt><dd>48 hours</dd></div>
+            <div><dt>Platform</dt><dd>Mobile app</dd></div>
+            <div><dt>Recognition</dt><dd>Appreciated by EDIT Institute</dd></div>
+          </dl>
+          <div class="cs-cover"><img src="assets/case-studies/artistry/hero.webp" alt="Artistry Connect home feed on a phone over a blue gradient" width="1600" height="1166"></div>
+        </div>
+      </section>
+
+      <!-- Brief -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap cs-two">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Problem statement</p>
+            <h2 class="cs-h2">Artists needed one place to show work and find collaborators.</h2>
+            <p class="cs-text">An online platform for artists wanted a mobile app that improves how artists <strong>showcase their portfolios, connect with peers and collaborate on projects</strong>. It had to make uploading artwork, creating galleries and sending collaboration requests easy.</p>
+          </div>
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Target audience</p>
+            <p class="cs-text" style="margin-top:0;">Independent and professional visual artists looking for a space to show their work, build connections and collaborate.</p>
+            <div class="cs-credits"><span>Freelance artists</span><span>Art students &amp; beginners</span><span>Creative professionals</span><span>Art enthusiasts</span><span>Creatives aged 18–35</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Timeline -->
+      <section class="cs-section">
+        <div class="cs-wrap cs-reveal">
+          <p class="cs-eyebrow">Project timeline</p>
+          <h2 class="cs-h2">Two days. One for thinking, one for making.</h2>
+          <div class="cs-days">
+            <div class="cs-day"><h3>Day 1 · UX</h3><ol><li>Problem identification</li><li>Brainstorming and ideation</li><li>Quick user research</li><li>Quick competitive analysis</li><li>Personas</li><li>User flow</li></ol></div>
+            <div class="cs-day"><h3>Day 2 · UI</h3><ol><li>Low-fidelity wireframes</li><li>Colour and typography</li><li>Grid and layouts</li><li>High-fidelity screens</li></ol></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Research -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">User research</p>
+            <h2 class="cs-h2">What the big platforms do, and what they miss.</h2>
+            <p class="cs-text">I studied ArtStation, Behance, DeviantArt, Dribbble and Instagram for how they handle portfolios, collaboration and community.</p>
+          </div>
+          <div class="cs-two cs-reveal" style="margin-top: 2.5rem;">
+            <div class="cs-card"><h3>Key takeaways</h3><ul class="cs-checks"><li>Artists need a clean, visual-first portfolio space</li><li>Uploading and organising work should be simple</li><li>Collaboration needs a simpler, direct process</li><li>Content discovery should follow art-style preferences</li></ul></div>
+            <div class="cs-card"><h3>Key goals</h3><ul class="cs-checks"><li>Browse artworks and discover artists</li><li>Connect and collaborate with other artists</li><li>Manage profile, galleries and requests</li><li>Personalised feed from day one</li></ul></div>
+          </div>
+          <div class="cs-table-wrap cs-reveal">
+            <table class="cs-table">
+              <thead><tr><th>Feature</th><th>ArtStation</th><th>Behance</th><th>DeviantArt</th><th>Dribbble</th><th>Instagram</th></tr></thead>
+              <tbody>
+                <tr><th>Portfolio showcase</th><td>Available</td><td>Available</td><td>Good</td><td class="is-weak">Limited</td><td class="is-weak">Limited</td></tr>
+                <tr><th>Connect with peers</th><td class="is-good">Strong</td><td class="is-good">Strong</td><td class="is-good">Strong</td><td>Basic</td><td class="is-good">Strong</td></tr>
+                <tr><th>Collaboration requests</th><td>Indirect</td><td>Indirect</td><td class="is-good">Available</td><td class="is-weak">Limited</td><td class="is-weak">Limited</td></tr>
+                <tr><th>Artwork uploading</th><td class="is-good">Very easy</td><td class="is-good">Seamless</td><td>Good</td><td>Simple</td><td>Easy</td></tr>
+                <tr><th>Create galleries</th><td>Available</td><td>Available</td><td>Good</td><td class="is-weak">Not available</td><td class="is-weak">Not available</td></tr>
+                <tr><th>Community size</th><td>Large</td><td>Large</td><td>Large</td><td>Large</td><td class="is-good">Huge</td></tr>
+                <tr><th>Likes, comments, feedback</th><td>Active</td><td>Active</td><td>Active</td><td>Active</td><td>Active</td></tr>
+                <tr><th>Ease of use</th><td>Moderate</td><td>Moderate</td><td class="is-weak">Crowded</td><td class="is-good">Clean</td><td class="is-good">Simple</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="cs-text cs-reveal">Most platforms keep collaboration indirect or limited, and the ones with good galleries are crowded or complex. A <strong>direct collab request</strong> in a clean, visual-first app became the core idea.</p>
+        </div>
+      </section>
+
+      <!-- Personas -->
+      <section class="cs-section">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">User personas</p>
+            <h2 class="cs-h2">Two artists, two kinds of collaboration.</h2>
+          </div>
+          <div class="cs-personas cs-reveal">
+            <article class="cs-persona">
+              <div class="cs-persona-head"><img src="assets/case-studies/artistry/persona-mira.webp" alt="" loading="lazy" width="251" height="251"><div><h3>Mira Verma</h3><p>Freelance digital illustrator · 24 · Bangalore</p></div></div>
+              <p class="cs-persona-bio">A self-taught artist sharing work across several platforms to build a portfolio and find freelance work. She finds it hard to discover like-minded artists to collaborate with.</p>
+              <dl>
+                <div><dt>Goals</dt><dd>A strong portfolio, connections with other illustrators, freelance clients.</dd></div>
+                <div><dt>Frustrations</dt><dd>Cluttered feeds, no good way to sort work into galleries, no easy way to collaborate in-app.</dd></div>
+                <div><dt>Needs</dt><dd>A feed tailored to her style, clean galleries, a quick and reliable collab request.</dd></div>
+              </dl>
+            </article>
+            <article class="cs-persona">
+              <div class="cs-persona-head"><img src="assets/case-studies/artistry/persona-arjun.webp" alt="" loading="lazy" width="251" height="251"><div><h3>Arjun Mehta</h3><p>Motion graphics designer at an agency · 30 · Mumbai</p></div></div>
+              <p class="cs-persona-bio">Works full time at an agency and posts experimental motion work online. He often teams up with illustrators and 3D artists on side projects.</p>
+              <dl>
+                <div><dt>Goals</dt><dd>Discover fresh artists, share quick video projects, organise work in themed collections.</dd></div>
+                <div><dt>Frustrations</dt><dd>Platforms don't prioritise video, no fast way to request a collab, irrelevant feeds.</dd></div>
+                <div><dt>Needs</dt><dd>Search by art style and medium, easy video upload, a collab button on profiles and artworks.</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flow & wireframes -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">User flow</p>
+            <h2 class="cs-h2">From splash to collab request in four taps.</h2>
+          </div>
+          <figure class="cs-figure is-flat cs-reveal"><img src="assets/case-studies/artistry/user-flow.webp" alt="User flow from splash screen and login to home, artwork, artist profile and collab request" loading="lazy" width="1600" height="1445"></figure>
+          <div class="cs-gallery cs-reveal">
+            <figure><img src="assets/case-studies/artistry/sketches.webp" alt="Hand-drawn wireframe sketches" loading="lazy" width="1453" height="1507"><figcaption>Paper sketches first</figcaption></figure>
+            <figure><img src="assets/case-studies/artistry/wireframes.webp" alt="Low-fidelity wireframes" loading="lazy" width="1600" height="1525"><figcaption>Then low-fidelity wireframes on a 4-column, 16px grid</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screens -->
+      <section class="cs-section is-accent">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">Solution</p>
+            <h2 class="cs-h2">A visual-first app where the artwork is the hero.</h2>
+          </div>
+
+          <div class="cs-feature cs-reveal">
+            <div class="cs-feature-media is-phones"><img src="assets/case-studies/artistry/splash.webp" alt="Onboarding screen: what kind of art inspires you?" loading="lazy" width="618" height="1213"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Personalised splash screen</span>
+              <h3>A tailored feed from the very first screen</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><p>During onboarding, artists pick the art styles they like, so their feed matches their taste from the start. They can skip it if they want.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature is-reverse cs-reveal">
+            <div class="cs-feature-media is-phones"><img src="assets/case-studies/artistry/home.webp" alt="Home feed with stories, featured carousel and art cards" loading="lazy" width="618" height="1213"><img src="assets/case-studies/artistry/search.webp" alt="Search screen to discover artists and artworks" loading="lazy" width="618" height="1213"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Home &amp; search</span>
+              <h3>Discovery and collaboration on every card</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><ul><li>A banner for collaboration calls and announcements, with a direct link to join</li><li>Story-style updates: New Drop, Featured Work, Collab Open</li><li>Clean art cards with like, comment, share and a <strong>Collab</strong> button right on the card</li><li>A floating action button to share new work instantly</li><li>Search by keyword or style to find artists, galleries and artworks</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature cs-reveal">
+            <div class="cs-feature-media is-phones"><img src="assets/case-studies/artistry/upload.webp" alt="Upload artwork screen with title, description and tags" loading="lazy" width="618" height="1376"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Upload screen</span>
+              <h3>Sharing work should take seconds</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><ul><li>Upload images or videos from the gallery, or drag and drop</li><li>A title and description to tell the story behind the piece</li><li>Tags and categories (Digital Art, Photography, 3D) improve discoverability</li><li>A sticky upload button, plus save as draft</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature is-reverse cs-reveal">
+            <div class="cs-feature-media is-phones"><img src="assets/case-studies/artistry/profile-gallery.webp" alt="Profile screen in gallery view" loading="lazy" width="618" height="1497"><img src="assets/case-studies/artistry/artist-profile.webp" alt="Another artist's profile with Connect and Collab buttons" loading="lazy" width="618" height="1376"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Profiles</span>
+              <h3>Organised galleries, and a direct way to connect</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>Your profile</h4><p>Create a gallery right from the profile. A clean, structured view of collections fixes messy portfolio management.</p></div>
+                <div class="cs-note is-decision"><h4>Another artist's profile</h4><p>Connect and Collab buttons sit right on the profile, and all their work lives in one scrollable space, which helps artists build a personal brand inside the community.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual design -->
+      <section class="cs-section">
+        <div class="cs-wrap">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Colours and typography</p>
+            <h2 class="cs-h2">A quiet interface so the art can be loud.</h2>
+          </div>
+          <div class="cs-swatches cs-reveal">
+            <div class="cs-swatch"><i style="--c:#3763D3"></i><span>#3763D3<small>Primary · actions</small></span></div>
+            <div class="cs-swatch"><i style="--c:#333333"></i><span>#333333<small>Text</small></span></div>
+            <div class="cs-swatch"><i style="--c:#F5F5F5"></i><span>#F5F5F5<small>Surface</small></span></div>
+            <div class="cs-swatch"><i style="--c:#D9D9D9"></i><span>#D9D9D9<small>Lines</small></span></div>
+            <div class="cs-swatch"><i style="--c:#F9F2D9"></i><span>#F9F2D9<small>Accent</small></span></div>
+            <div class="cs-swatch"><i style="--c:#56C3C9"></i><span>#56C3C9<small>Accent</small></span></div>
+            <div class="cs-swatch"><i style="--c:#EA104A"></i><span>#EA104A<small>Accent</small></span></div>
+          </div>
+          <div class="cs-type cs-reveal" style="font-family: 'Inter', var(--font-main);">
+            <b>Inter</b>
+            <ul><li>Regular</li><li>Medium</li><li>Semibold</li><li>Bold</li></ul>
+            <p>4-column grid · 16px margins · 16px gutters</p>
+          </div>
+          <div class="cs-gallery cs-reveal">
+            <figure><img src="assets/case-studies/artistry/brand-tote.webp" alt="Artistry tote bag" loading="lazy" width="1211" height="992"></figure>
+            <figure><img src="assets/case-studies/artistry/brand-card.webp" alt="Artistry business card" loading="lazy" width="1168" height="927"></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Outcome -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap">
+          <div class="cs-two cs-reveal">
+            <div>
+              <p class="cs-eyebrow">Challenges</p>
+              <ul class="cs-checks is-cross"><li>Managing scope within 48 hours</li><li>No time to build a working prototype</li><li>Choosing the essential screens while keeping the UI consistent</li></ul>
+            </div>
+            <div>
+              <p class="cs-eyebrow">Outcome</p>
+              <ul class="cs-checks"><li>Personalised onboarding</li><li>A visual-first home feed</li><li>Easy collaboration and connection</li><li>Structured gallery creation</li><li>A quick upload flow</li></ul>
+            </div>
+          </div>
+          <div class="cs-two cs-reveal" style="margin-top: 3.5rem;">
+            <div>
+              <p class="cs-eyebrow">Learnings</p>
+              <ul class="cs-checks"><li>Prioritising the user flow matters most under time pressure</li><li>Designing UI components that scale to many use cases</li><li>Building a visual-first experience where content is the hero</li></ul>
+            </div>
+            <div>
+              <p class="cs-eyebrow">If I had more time</p>
+              <ul class="cs-checks"><li>Build an interactive prototype</li><li>Add notifications, chat and collab request management</li><li>Run quick user testing to validate usability</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Behance + next project -->
+      <section class="cs-end">
+        <div class="cs-wrap cs-end-grid cs-reveal">
+          <div class="cs-behance">
+            <div>
+              <p class="cs-eyebrow">Full presentation</p>
+              <h2 class="cs-h3">Want every screen and slide?</h2>
+              <p>The complete case study lives on Behance, with all the high-fidelity screens.</p>
+            </div>
+            <a href="https://www.behance.net/gallery/232113433/Artistry-Connect-The-48-Hour-Design-Sprint" target="_blank" rel="noopener noreferrer" class="cs-btn magnetic" style="align-self:flex-start;">View on Behance <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+          <a href="club-duelz.html" class="cs-next">
+            <div>
+              <small>Next project</small>
+              <strong>Club Duelz</strong>
+              <p>A real-time match manager for local football players in India.</p>
+            </div>
+            <span class="cs-next-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer class="footer-section" id="footer">
+      <div class="footer-container">
+
+        <!-- Top Row: Links and Description -->
+        <div class="footer-top-row">
+          <!-- Left Column: Links -->
+          <div class="footer-links-col">
+            <div class="footer-links">
+              <a href="mailto:banerjeekrishnaaa35@gmail.com" class="footer-link">EMAIL</a>
+              <a href="https://www.linkedin.com/in/krishna-banerjee-384554218" target="_blank"
+                class="footer-link">LINKEDIN</a>
+              <a href="https://www.behance.net/krishnabanerjee" target="_blank" class="footer-link">BEHANCE</a>
+              <a href="https://instagram.com/kryzen_ui_ux" target="_blank" class="footer-link">@KRYZEN_UI_UX</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Paragraph -->
+          <div class="footer-desc-col">
+            <p class="footer-description">Open to freelance projects and full-time UI/UX roles. If you have a product
+              that needs better design thinking then reach out.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Heading (Full Width for 2-row layout) -->
+        <div class="footer-heading-row">
+          <h2 class="footer-heading">Let's build something <br>worth using.</h2>
+        </div>
+
+        <!-- Giant Star Graphic (absolutely positioned behind/cropped) -->
+        <div class="footer-star-wrap">
+          <svg viewBox="0 0 200 200" class="footer-star-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon
+              points="100,10 113.8,66.2 163.6,36.4 133.8,86.2 190,100 133.8,113.8 163.6,163.6 113.8,133.8 100,190 86.2,133.8 36.4,163.6 66.2,113.8 10,100 66.2,86.2 36.4,36.4 86.2,66.2"
+              fill="#B7E900" />
+          </svg>
+        </div>
+
+        <!-- Bottom Metadata Bar -->
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 Krishna Banerjee. Designed in Figma.</p>
+          <p class="footer-location">West Bengal, India · Open to Remote</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Interactive AI Chatbot Widget -->
+    <div class="chatbot-widget">
+      <!-- Hover Tooltip -->
+      <div class="chatbot-tooltip">Ask Krishna's AI Assistant</div>
+
+      <!-- Chat Toggle Trigger -->
+      <button class="chatbot-toggle magnetic" id="chatToggle" aria-label="Open chat assistant">
+        <div class="bot-icon-wrapper">
+          <svg class="bot-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+        <span class="pulse-ring"></span>
+        <span class="chat-badge-dot"></span>
+      </button>
+
+      <!-- Chat Drawer -->
+      <div class="chatbot-drawer" id="chatDrawer">
+
+        <!-- Header -->
+        <div class="chat-header">
+          <div class="bot-avatar">
+            <span class="avatar-dot"></span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+              <circle cx="12" cy="5" r="2"></circle>
+              <path d="M12 7v4"></path>
+              <line x1="8" y1="16" x2="8" y2="16.01"></line>
+              <line x1="16" y1="16" x2="16" y2="16.01"></line>
+            </svg>
+          </div>
+          <div class="header-info">
+            <h4>KB Assistant</h4>
+            <span class="status-online">Online</span>
+          </div>
+          <button class="chat-close-btn magnetic" id="chatClose" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Chat History -->
+        <div class="chat-messages" id="chatMessages">
+          <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Predefined Quick Queries -->
+        <div class="chat-quick-queries" id="quickQueries">
+          <button class="quick-btn" data-query="Who is Krishna?">About Krishna</button>
+          <button class="quick-btn" data-query="What services do you offer?">Services</button>
+          <button class="quick-btn" data-query="Are you available for hiring?">Availability</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+          <textarea id="chatInput" rows="1" placeholder="Type a message..."
+            aria-label="Message to assistant"></textarea>
+          <button class="chat-send-btn magnetic" id="chatSend" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript Scripts -->
+  <script src="src/cursor.js?v=2027-13"></script>
+  <script src="src/parallax.js?v=2027-7"></script>
+  <script src="src/chatbot.js?v=2027-1"></script>
+  <script src="src/case-study.js?v=1"></script>
+
+</body>
+
+</html>

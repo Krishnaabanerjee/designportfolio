@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iraje PAM: enterprise security redesign case study — Krishna Banerjee</title>
+  <meta name="description" content="Redesigning Iraje PAM, a privileged access management system, so security teams find what matters faster.">
+
+  <!-- SEO & Open Graph Metadata -->
+  <meta property="og:title" content="Iraje PAM: enterprise security redesign case study — Krishna Banerjee">
+  <meta property="og:description" content="Redesigning Iraje PAM, a privileged access management system, so security teams find what matters faster.">
+  <meta property="og:type" content="article">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@400;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="src/style.css?v=2027-58">
+  <link rel="stylesheet" href="src/case-study.css?v=5">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+
+<body class="cs-page" style="--cs-accent: #155DFC;">
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor" id="customCursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-text"></span>
+  </div>
+
+  <!-- Tech Design Grid Overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- Main Container -->
+  <div class="page-container">
+
+    <!-- Navigation Header -->
+    <header class="header">
+      <a href="index.html#home" class="logo magnetic">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </span>
+        <span class="logo-text">Krishna Banerjee</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html#projects" class="nav-link magnetic">Explore Projects</a>
+        <a href="about.html" class="nav-link magnetic">About Me</a>
+        <a href="creative-lab.html" class="nav-link magnetic">Creative Lab</a>
+        <a href="resume.html" class="nav-link magnetic">Resume</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="#footer" class="btn btn-connect magnetic">Let's Connect</a>
+      </div>
+
+      <!-- Responsive Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="drawer-nav">
+        <a href="index.html#projects" class="drawer-link">Explore Projects</a>
+        <a href="about.html" class="drawer-link">About Me</a>
+        <a href="creative-lab.html" class="drawer-link">Creative Lab</a>
+        <a href="resume.html" class="drawer-link">Resume</a>
+        <a href="#footer" class="drawer-link drawer-btn">Let's Connect</a>
+      </nav>
+    </div>
+
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero -->
+      <section class="cs-hero">
+        <div class="cs-wrap">
+          <a href="index.html#projects" class="cs-back magnetic"><span aria-hidden="true">←</span> All projects</a>
+          <p class="cs-meta"><span class="cs-num">02</span><span>Enterprise dashboard redesign</span><span>2026</span></p>
+          <h1 class="cs-title">Iraje PAM</h1>
+          <p class="cs-pitch">Redesigning a Privileged Access Management system so security teams, admins and auditors find what matters faster.</p>
+          <div class="cs-actions">
+            <a href="https://www.behance.net/gallery/245617841/Enterprise-Security-UI-UX-Case-Study" target="_blank" rel="noopener noreferrer" class="cs-btn magnetic">View on Behance <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+          <dl class="cs-facts">
+            <div><dt>Role</dt><dd>UI/UX designer &amp; team lead</dd></div>
+            <div><dt>Team</dt><dd>Team of 4</dd></div>
+            <div><dt>Duration</dt><dd>4 weeks</dd></div>
+            <div><dt>Platform</dt><dd>Web application</dd></div>
+            <div><dt>Tools</dt><dd>Figma</dd></div>
+          </dl>
+          <div class="cs-cover"><img style="max-height: 760px; object-fit: cover; object-position: top;" src="assets/case-studies/iraje/screen-dash.webp" alt="Redesigned Iraje PAM dashboard with session activity, connection types and recent alerts" width="1444" height="1598"></div>
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap cs-two">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Project overview</p>
+            <h2 class="cs-h2">Powerful software that was hard to use.</h2>
+            <p class="cs-text">Iraje PAM is an enterprise Privileged Access Management application. IT security teams, system administrators and auditors use it to manage, monitor and control privileged access across enterprise systems.</p>
+            <p class="cs-text">The existing system suffered from <strong>complex navigation, overwhelming data and inconsistent UI patterns</strong>, which slowed users down and made it hard for new users to learn.</p>
+            <p class="cs-text">This was an industry design challenge from Iraje: redesign their PAM system for Admins, Auditors, Operators and Security teams.</p>
+          </div>
+          <div class="cs-reveal">
+            <div class="cs-cards">
+              <div class="cs-card"><span class="cs-card-num">Objective 01</span><h3>Simplify complex workflows</h3><p>Reduce cognitive load by streamlining information architecture and navigation.</p></div>
+              <div class="cs-card"><span class="cs-card-num">Objective 02</span><h3>Improve user efficiency</h3><p>Faster task completion through better visual hierarchy and quick actions.</p></div>
+              <div class="cs-card"><span class="cs-card-num">Objective 03</span><h3>Enhance visual design</h3><p>A modern, professional look that builds user confidence.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Challenge -->
+      <section class="cs-section">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">The challenge</p>
+            <h2 class="cs-h2">Three problems behind every slow task.</h2>
+          </div>
+          <div class="cs-cards cs-reveal">
+            <div class="cs-card"><span class="cs-card-num">01</span><h3>Complex information architecture</h3><p>Many modules with dense data tables, unclear relationships between features and inconsistent navigation made it hard to find things quickly.</p></div>
+            <div class="cs-card"><span class="cs-card-num">02</span><h3>Role-based complexity</h3><p>Admins, Auditors and Operators need different experiences, but the old system showed every feature to everyone.</p></div>
+            <div class="cs-card"><span class="cs-card-num">03</span><h3>Real-time data overload</h3><p>Critical security data has to be live, but showing too much at once slowed decisions and increased errors.</p></div>
+          </div>
+          <div class="cs-ba cs-reveal">
+            <figure><img src="assets/case-studies/iraje/before.webp?v=2" alt="The original Iraje PAM interface" loading="lazy" width="1870" height="1374"><figcaption>Before</figcaption></figure>
+            <figure><img src="assets/case-studies/iraje/after.webp?v=2" alt="The redesigned Iraje PAM dashboard" loading="lazy" width="1870" height="1374"><figcaption>After</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">Design process</p>
+            <h2 class="cs-h2">From research to high fidelity in four steps.</h2>
+          </div>
+          <div class="cs-cards cs-reveal">
+            <div class="cs-card"><span class="cs-card-num">01</span><h3>Research</h3><p>Secondary research, competitive analysis and a usability audit of the existing system.</p><ul><li>User personas</li><li>Journey mapping</li><li>Pain point analysis</li></ul></div>
+            <div class="cs-card"><span class="cs-card-num">02</span><h3>Information architecture</h3><p>Restructuring navigation and organising features into logical groups.</p><ul><li>Sitemap</li><li>User flows</li><li>Navigation design</li></ul></div>
+            <div class="cs-card"><span class="cs-card-num">03</span><h3>Design system</h3><p>A cohesive design language with reusable components.</p><ul><li>Colour palette</li><li>Typography scale</li><li>Component library</li></ul></div>
+            <div class="cs-card"><span class="cs-card-num">04</span><h3>High-fidelity design</h3><p>Detailed mockups and interactive prototypes for every module.</p><ul><li>UI design</li><li>Prototyping</li><li>User testing</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- IA -->
+      <section class="cs-section">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">01 · Information architecture</p>
+            <h2 class="cs-h2">16+ modules, organised into four pillars.</h2>
+            <p class="cs-text">Users find a feature by thinking about their task first. Grouping everything under four pillars made the sidebar match how people actually work.</p>
+          </div>
+          <div class="cs-cards cs-reveal">
+            <div class="cs-card"><span class="cs-card-num">Pillar 01</span><h3>User &amp; access management</h3><ul><li>Login &amp; access control</li><li>User management</li><li>Groups with permissions</li></ul></div>
+            <div class="cs-card"><span class="cs-card-num">Pillar 02</span><h3>Device &amp; content management</h3><ul><li>Device management across networks</li><li>Video on demand library</li><li>Media assets repository</li></ul></div>
+            <div class="cs-card"><span class="cs-card-num">Pillar 03</span><h3>Monitoring &amp; analytics</h3><ul><li>Real-time cockpit dashboard</li><li>Active session monitoring</li><li>Engine &amp; connection tracking</li></ul></div>
+            <div class="cs-card"><span class="cs-card-num">Pillar 04</span><h3>System administration</h3><ul><li>Configuration &amp; audit logs</li><li>System settings</li><li>Compliance reporting</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screens -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">Design solution</p>
+            <h2 class="cs-h2">Clarity for every role, without hiding the power.</h2>
+          </div>
+
+          <div class="cs-feature cs-reveal">
+            <div class="cs-feature-media"><img src="assets/case-studies/iraje/screen-login.webp" alt="Secure Access Portal login with role selection and multi-factor authentication" loading="lazy" width="1440" height="1024"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">02 · Authentication</span>
+              <h3>Secure login with role-based access</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>What it does</h4><p>Users pick their role, sign in, and verify with an authenticator app (Google or Microsoft) or a mobile/email OTP. Biometric sign-in is one tap away.</p></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>The QR setup and 6-digit verification are split into short, focused steps with clear instructions, so security never feels like a maze.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature is-reverse cs-reveal">
+            <div class="cs-feature-media"><img src="assets/case-studies/iraje/screen-dash.webp" alt="Dashboard with live metrics, charts and recent alerts" loading="lazy" width="1444" height="1598"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">02 · Dashboard</span>
+              <h3>Real-time overview at a glance</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>What it does</h4><p>Live metrics for active sessions, users, critical alerts and managed assets with trend indicators, plus session activity and connection type charts.</p></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>The most critical information sits above the fold. Colour-coded alerts and trend arrows let security teams judge system health and react fast.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature cs-reveal">
+            <div class="cs-feature-media"><img src="assets/case-studies/iraje/screen-users.webp" alt="User management table with roles, departments and access levels" loading="lazy" width="1440" height="1230"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">03 · Core modules</span>
+              <h3>One table pattern, learned once</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>What it does</h4><p>Users, groups, sessions, connections, assets and audit logs: full create, edit and view flows with role assignment, permissions and bulk actions.</p></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>Every core module uses the same table layout. Search, filters and export always sit in the same place, so knowledge transfers between sections and training time drops.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-gallery cs-reveal">
+            <figure><img src="assets/case-studies/iraje/screen-sessions.webp" alt="Session monitoring with risk level and status" loading="lazy" width="1440" height="1315"><figcaption>Session monitoring: spot and end risky sessions</figcaption></figure>
+            <figure><img src="assets/case-studies/iraje/screen-audit.webp" alt="Audit logs with severity and result" loading="lazy" width="1440" height="1437"><figcaption>Audit logs: a full trail with severity</figcaption></figure>
+          </div>
+
+          <div class="cs-feature is-reverse cs-reveal" style="margin-top: clamp(5rem, 14vh, 8rem);">
+            <div class="cs-feature-media"><img src="assets/case-studies/iraje/screen-cockpit.webp" alt="Cockpit with live user status, CPU utilisation and command execution" loading="lazy" width="1440" height="1182"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">04 · Advanced modules</span>
+              <h3>Power features, revealed only when needed</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>What it does</h4><p>Automated device discovery with scheduled jobs and protocol selection, a live Cockpit for CPU, memory and network health, and video-on-demand playback of recorded sessions.</p></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>Progressive disclosure. Complex configuration appears only when it's needed, and Device Discovery uses tabs (Status, Jobs, Settings) to stay calm.</p></div>
+              </div>
+            </div>
+          </div>
+          <figure class="cs-figure cs-reveal"><img src="assets/case-studies/iraje/screen-discovery.webp" alt="Device discovery with status, jobs and settings tabs" loading="lazy" width="1440" height="1097"><figcaption>Device Discovery: tabs keep a dense module manageable.</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- Design system -->
+      <section class="cs-section">
+        <div class="cs-wrap">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">05 · Design system</p>
+            <h2 class="cs-h2">Blue for trust. Semantic colour for speed.</h2>
+            <p class="cs-text">The palette is built on a primary blue that signals trust and security. Light and dark backgrounds support long monitoring sessions, and semantic colours make status and priority instantly readable.</p>
+          </div>
+          <div class="cs-swatches cs-reveal">
+            <div class="cs-swatch"><i style="--c:#155DFC"></i><span>#155DFC<small>Primary · actions</small></span></div>
+            <div class="cs-swatch"><i style="--c:#FFFDFD"></i><span>#FFFDFD<small>Light background</small></span></div>
+            <div class="cs-swatch"><i style="--c:#020617"></i><span>#020617<small>Dark background</small></span></div>
+            <div class="cs-swatch"><i style="--c:#00A63E"></i><span>Success<small>Status</small></span></div>
+            <div class="cs-swatch"><i style="--c:#F0B100"></i><span>Warning<small>Status</small></span></div>
+            <div class="cs-swatch"><i style="--c:#E7000B"></i><span>Error<small>Status</small></span></div>
+          </div>
+          <div class="cs-type cs-reveal" style="font-family: 'Inter', var(--font-main);">
+            <b>Inter</b>
+            <ul><li>H1 · Bold 24</li><li>H2 · Medium 24</li><li>H3 · Semibold 20</li><li>Body · Medium 16</li><li>Link · Medium 14</li></ul>
+            <p>Inter stays readable from big dashboard headings down to small table text.</p>
+          </div>
+          <figure class="cs-figure cs-reveal"><img src="assets/case-studies/iraje/moodboard.webp" alt="Moodboard: protective, safe, reliable, intelligent, secure, modern, powerful" loading="lazy" width="925" height="569"><figcaption>Moodboard: protective, reliable, intelligent, modern.</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="cs-section is-accent">
+        <div class="cs-wrap">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Results &amp; impact</p>
+            <h2 class="cs-h2">A complete ecosystem, redesigned.</h2>
+          </div>
+          <div class="cs-stats is-plain cs-reveal">
+            <div class="cs-stat"><b>16+</b><span>Modules designed across the whole application</span></div>
+            <div class="cs-stat"><b>4</b><span>User roles: Admin, Auditor, Operator, Security</span></div>
+            <div class="cs-stat"><b>100%</b><span>Role-based access with a dynamic permission system</span></div>
+            <div class="cs-stat"><b>24/7</b><span>Real-time monitoring and security oversight</span></div>
+          </div>
+          <div class="cs-cards cs-reveal" style="margin-top: 1rem;">
+            <div class="cs-card"><h3>Faster tasks</h3><p>Streamlined workflows cut the steps for common tasks (an estimated 40% faster).</p></div>
+            <div class="cs-card"><h3>Less training</h3><p>Consistent patterns shorten the learning curve for new users.</p></div>
+            <div class="cs-card"><h3>Accessible &amp; responsive</h3><p>Designed to WCAG 2.1 AA with keyboard navigation, from large displays down to tablets.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learnings -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">Key learnings</p>
+            <h2 class="cs-h2">What enterprise UX taught me.</h2>
+          </div>
+          <div class="cs-cards cs-reveal">
+            <div class="cs-card"><span class="cs-card-num">01</span><h3>Progressive disclosure</h3><p>Complex features become manageable when they appear based on need and expertise.</p></div>
+            <div class="cs-card"><span class="cs-card-num">02</span><h3>Consistent patterns</h3><p>Standard interactions across modules reduce cognitive load and speed up proficiency.</p></div>
+            <div class="cs-card"><span class="cs-card-num">03</span><h3>Visual hierarchy</h3><p>Clear type and colour coding help users scan and prioritise critical security information.</p></div>
+            <div class="cs-card"><span class="cs-card-num">04</span><h3>Design systems</h3><p>A strong component library keeps things consistent and speeds up new features.</p></div>
+          </div>
+          <div class="cs-reveal" style="margin-top: 3rem;">
+            <p class="cs-eyebrow">Team</p>
+            <div class="cs-credits"><span>Krishna Banerjee</span><span>Sweta Biswal</span><span>Priyanka Birari</span><span>Shikha Shrivastava</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Behance + next project -->
+      <section class="cs-end">
+        <div class="cs-wrap cs-end-grid cs-reveal">
+          <div class="cs-behance">
+            <div>
+              <p class="cs-eyebrow">Full presentation</p>
+              <h2 class="cs-h3">Want every screen and slide?</h2>
+              <p>The complete case study lives on Behance, with all the high-fidelity screens.</p>
+            </div>
+            <a href="https://www.behance.net/gallery/245617841/Enterprise-Security-UI-UX-Case-Study" target="_blank" rel="noopener noreferrer" class="cs-btn magnetic" style="align-self:flex-start;">View on Behance <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+          <a href="sales-studio.html" class="cs-next">
+            <div>
+              <small>Next project</small>
+              <strong>The Sales Studio</strong>
+              <p>Five months designing SaaS, PWA, and content-sharing products for real clients.</p>
+            </div>
+            <span class="cs-next-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer class="footer-section" id="footer">
+      <div class="footer-container">
+
+        <!-- Top Row: Links and Description -->
+        <div class="footer-top-row">
+          <!-- Left Column: Links -->
+          <div class="footer-links-col">
+            <div class="footer-links">
+              <a href="mailto:banerjeekrishnaaa35@gmail.com" class="footer-link">EMAIL</a>
+              <a href="https://www.linkedin.com/in/krishna-banerjee-384554218" target="_blank"
+                class="footer-link">LINKEDIN</a>
+              <a href="https://www.behance.net/krishnabanerjee" target="_blank" class="footer-link">BEHANCE</a>
+              <a href="https://instagram.com/kryzen_ui_ux" target="_blank" class="footer-link">@KRYZEN_UI_UX</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Paragraph -->
+          <div class="footer-desc-col">
+            <p class="footer-description">Open to freelance projects and full-time UI/UX roles. If you have a product
+              that needs better design thinking then reach out.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Heading (Full Width for 2-row layout) -->
+        <div class="footer-heading-row">
+          <h2 class="footer-heading">Let's build something <br>worth using.</h2>
+        </div>
+
+        <!-- Giant Star Graphic (absolutely positioned behind/cropped) -->
+        <div class="footer-star-wrap">
+          <svg viewBox="0 0 200 200" class="footer-star-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon
+              points="100,10 113.8,66.2 163.6,36.4 133.8,86.2 190,100 133.8,113.8 163.6,163.6 113.8,133.8 100,190 86.2,133.8 36.4,163.6 66.2,113.8 10,100 66.2,86.2 36.4,36.4 86.2,66.2"
+              fill="#B7E900" />
+          </svg>
+        </div>
+
+        <!-- Bottom Metadata Bar -->
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 Krishna Banerjee. Designed in Figma.</p>
+          <p class="footer-location">West Bengal, India · Open to Remote</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Interactive AI Chatbot Widget -->
+    <div class="chatbot-widget">
+      <!-- Hover Tooltip -->
+      <div class="chatbot-tooltip">Ask Krishna's AI Assistant</div>
+
+      <!-- Chat Toggle Trigger -->
+      <button class="chatbot-toggle magnetic" id="chatToggle" aria-label="Open chat assistant">
+        <div class="bot-icon-wrapper">
+          <svg class="bot-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+        <span class="pulse-ring"></span>
+        <span class="chat-badge-dot"></span>
+      </button>
+
+      <!-- Chat Drawer -->
+      <div class="chatbot-drawer" id="chatDrawer">
+
+        <!-- Header -->
+        <div class="chat-header">
+          <div class="bot-avatar">
+            <span class="avatar-dot"></span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+              <circle cx="12" cy="5" r="2"></circle>
+              <path d="M12 7v4"></path>
+              <line x1="8" y1="16" x2="8" y2="16.01"></line>
+              <line x1="16" y1="16" x2="16" y2="16.01"></line>
+            </svg>
+          </div>
+          <div class="header-info">
+            <h4>KB Assistant</h4>
+            <span class="status-online">Online</span>
+          </div>
+          <button class="chat-close-btn magnetic" id="chatClose" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Chat History -->
+        <div class="chat-messages" id="chatMessages">
+          <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Predefined Quick Queries -->
+        <div class="chat-quick-queries" id="quickQueries">
+          <button class="quick-btn" data-query="Who is Krishna?">About Krishna</button>
+          <button class="quick-btn" data-query="What services do you offer?">Services</button>
+          <button class="quick-btn" data-query="Are you available for hiring?">Availability</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+          <textarea id="chatInput" rows="1" placeholder="Type a message..."
+            aria-label="Message to assistant"></textarea>
+          <button class="chat-send-btn magnetic" id="chatSend" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript Scripts -->
+  <script src="src/cursor.js?v=2027-13"></script>
+  <script src="src/parallax.js?v=2027-7"></script>
+  <script src="src/chatbot.js?v=2027-1"></script>
+  <script src="src/case-study.js?v=1"></script>
+
+</body>
+
+</html>

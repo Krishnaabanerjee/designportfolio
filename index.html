@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krishna Banerjee — Creative UI/UX Designer & Developer</title>
+  <meta name="description"
+    content="Portfolio of Krishna Banerjee, a UI/UX Designer who designs things that feel obvious to use. Available for full time roles & freelance projects.">
+
+  <!-- SEO & Open Graph Metadata -->
+  <meta property="og:title" content="Krishna Banerjee — Creative UI/UX Designer & Developer">
+  <meta property="og:description"
+    content="Portfolio of Krishna Banerjee, a UI/UX Designer who designs things that feel obvious to use.">
+  <meta property="og:type" content="website">
+
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@400;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="src/style.css?v=2027-58">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+
+<body>
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor" id="customCursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-text"></span>
+  </div>
+
+  <!-- Tech Design Grid Overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- Main Container -->
+  <div class="page-container">
+
+    <!-- Navigation Header -->
+    <header class="header">
+      <a href="#home" class="logo magnetic">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </span>
+        <span class="logo-text">Krishna Banerjee</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#projects" class="nav-link magnetic">Explore Projects</a>
+        <a href="about.html" class="nav-link magnetic">About Me</a>
+        <a href="creative-lab.html" class="nav-link magnetic">Creative Lab</a>
+        <a href="resume.html" class="nav-link magnetic">Resume</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="#footer" class="btn btn-connect magnetic">Let's Connect</a>
+      </div>
+
+      <!-- Responsive Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="drawer-nav">
+        <a href="#projects" class="drawer-link">Explore Projects</a>
+        <a href="about.html" class="drawer-link">About Me</a>
+        <a href="creative-lab.html" class="drawer-link">Creative Lab</a>
+        <a href="resume.html" class="drawer-link">Resume</a>
+        <a href="#footer" class="drawer-link drawer-btn">Let's Connect</a>
+      </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- Hero Section -->
+      <section class="hero-section" id="home">
+
+        <!-- Status Badges -->
+        <div class="hero-badges">
+          <div class="role-badge">UI UX Designer - West Bengal, India</div>
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span class="status-text">Available for full time roles & freelance projects</span>
+          </div>
+        </div>
+
+        <!-- Main Title -->
+        <h1 class="hero-title">
+          I design things that<br>feel <span class="highlight">obvious</span> to use.
+        </h1>
+
+        <!-- Hero Subtitle -->
+        <p class="hero-subtitle">
+          Started as a developer. Fell in love with design. Now I bring both worlds together, building interfaces with a
+          coder's logic and a designer's eye.
+        </p>
+
+        <!-- Call to Action -->
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary magnetic">View My Work</a>
+        </div>
+
+        <!-- Floating Parallax Images -->
+        <div class="floating-images-wrap">
+          <!-- Far Left: Scenic Park -->
+          <div class="floating-img-card card-scenic" data-parallax-factor="0.08" data-tilt-factor="0.15">
+            <div class="img-wrapper">
+              <img src="assets/hero/scenic_park.jpg" alt="Lush scenic green park and mountain trail background">
+            </div>
+          </div>
+
+          <!-- Middle Left: Woman with Bicycle -->
+          <div class="floating-img-card card-bicycle" data-parallax-factor="0.05" data-tilt-factor="-0.1">
+            <div class="img-wrapper">
+              <img src="assets/hero/person_bicycle.jpg" alt="A portrait of a woman standing with a bicycle on a road">
+            </div>
+          </div>
+
+          <!-- Middle Right: Modern Laptop Setup -->
+          <div class="floating-img-card card-laptop" data-parallax-factor="0.06" data-tilt-factor="0.12">
+            <div class="img-wrapper">
+              <img src="assets/hero/Frame 12.jpg"
+                alt="A graphic tablet being used with a stylus pen in front of a laptop screen">
+            </div>
+          </div>
+
+          <!-- Far Right: Female UI/UX Designer Portrait (Krishna) -->
+          <div class="floating-img-card card-portrait" data-parallax-factor="0.09" data-tilt-factor="-0.08">
+            <div class="img-wrapper">
+              <img src="assets/hero/developer_portrait.jpg" alt="Female UI UX designer portrait close up smiling">
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Footer Footer Controls -->
+        <div class="hero-footer">
+          <div class="social-links">
+            <a href="mailto:banerjeekrishnaaa35@gmail.com" class="social-btn magnetic" aria-label="Email">
+              <img src="assets/icons/weui_email-outlined.png" alt="Email Icon">
+            </a>
+
+            <a href="https://www.behance.net/krishnabanerjee" target="_blank" rel="noopener noreferrer"
+              class="social-btn magnetic" aria-label="Behance">
+              <img src="assets/icons/iconoir_behance.png" alt="Behance Icon">
+            </a>
+
+            <a href="https://www.linkedin.com/in/krishna-banerjee-384554218" target="_blank" rel="noopener noreferrer"
+              class="social-btn magnetic" aria-label="LinkedIn">
+              <img src="assets/icons/ri_linkedin-line.png" alt="LinkedIn Icon">
+            </a>
+          </div>
+
+          <div class="scroll-explore">
+            <span class="arrow-down">
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </span>
+            <span class="scroll-text">Scroll to explore</span>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Selected Work Section -->
+      <section class="projects-section" id="projects">
+        <div class="projects-container">
+
+          <header class="projects-header">
+            <div class="projects-heading">
+              <h2 class="projects-title">Projects that made me <span class="projects-title-accent">think hard.</span></h2>
+            </div>
+            <div class="projects-header-side">
+              <p class="projects-subtitle">From 48 hour sprints to months long SaaS products. Here's where my thinking
+                lives.</p>
+              <a href="https://www.behance.net/krishnabanerjee" target="_blank" rel="noopener noreferrer"
+                class="projects-all-link">All projects on Behance <span aria-hidden="true">↗</span></a>
+            </div>
+          </header>
+
+          <div class="projects-grid">
+
+            <!-- Project 01: Kenn (featured) -->
+            <div class="project-stack">
+              <article class="project-card card-full" data-project="01">
+                <div class="project-info">
+                  <p class="project-meta">
+                    <span class="project-number">01</span>
+                    <span class="project-type">AI product, concept to UI</span>
+                    <span class="project-year">2026</span>
+                  </p>
+                  <h3 class="project-name">Kenn</h3>
+                  <p class="project-pitch">An AI learning companion that shows self-taught learners what to study next, and why.</p>
+                  <p class="project-role"><span class="project-role-label">Role</span>Product designer · Research, UX, UI</p>
+                  <div class="project-actions">
+                    <a href="kenn.html" class="project-btn magnetic">Read the case study</a>
+                    <a href="https://kenn-dusky.vercel.app/" target="_blank" rel="noopener noreferrer"
+                      class="project-link">Open Kenn <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+                <a href="kenn.html"
+                  class="project-visual visual-flat" tabindex="-1"
+                  aria-hidden="true">
+                  <span class="visual-img-wrapper">
+                    <img src="assets/project_kenn_hero.png" alt="">
+                  </span>
+                  <span class="project-visual-arrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg></span>
+                </a>
+              </article>
+            </div>
+
+            <!-- Project 02: Iraje PAM -->
+            <div class="project-stack">
+              <article class="project-card card-full card-reverse" data-project="02">
+                <a href="iraje-pam.html" class="project-visual" tabindex="-1" aria-hidden="true">
+                  <span class="visual-img-wrapper">
+                    <img src="assets/project_iraje.jpg?v=3" alt="">
+                  </span>
+                  <span class="project-visual-arrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg></span>
+                </a>
+                <div class="project-info">
+                  <p class="project-meta">
+                    <span class="project-number">02</span>
+                    <span class="project-type">Enterprise dashboard redesign</span>
+                    <span class="project-year">2026</span>
+                  </p>
+                  <h3 class="project-name">Iraje PAM</h3>
+                  <p class="project-pitch">A security dashboard for enterprises, restructured so admins find what matters faster.</p>
+                  <p class="project-role"><span class="project-role-label">Role</span>UI/UX designer &amp; team lead · Team of 4</p>
+                  <div class="project-actions">
+                    <a href="iraje-pam.html" class="project-btn">Read the case study</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Project 03: The Sales Studio -->
+            <div class="project-stack">
+              <article class="project-card card-full" data-project="03">
+                <a href="sales-studio.html" class="project-visual" tabindex="-1" aria-hidden="true">
+                  <span class="visual-img-wrapper">
+                    <img src="assets/project_salesstudio.jpg?v=2" alt="">
+                  </span>
+                  <span class="project-visual-arrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg></span>
+                </a>
+                <div class="project-info">
+                  <p class="project-meta">
+                    <span class="project-number">03</span>
+                    <span class="project-type">SaaS &amp; PWA, client work</span>
+                    <span class="project-year">2024–25</span>
+                  </p>
+                  <h3 class="project-name">The Sales Studio</h3>
+                  <p class="project-pitch">Five months designing SaaS, PWA, and content-sharing products for real clients.</p>
+                  <p class="project-role"><span class="project-role-label">Role</span>UI/UX design intern</p>
+                  <div class="project-actions">
+                    <a href="sales-studio.html" class="project-btn">See the projects</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Project 04: Artistry Connect -->
+            <div class="project-stack">
+              <article class="project-card card-full card-reverse" data-project="04">
+                <a href="artistry-connect.html"
+                  class="project-visual" tabindex="-1" aria-hidden="true">
+                  <span class="visual-img-wrapper">
+                    <img src="assets/project_artistry.jpg?v=2" alt="">
+                  </span>
+                  <span class="project-visual-arrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg></span>
+                </a>
+                <div class="project-info">
+                  <p class="project-meta">
+                    <span class="project-number">04</span>
+                    <span class="project-type">Mobile app, 48-hour sprint</span>
+                    <span class="project-year">2025</span>
+                  </p>
+                  <h3 class="project-name">Artistry Connect</h3>
+                  <p class="project-pitch">A mobile app that connects artists with clients, designed end to end in 48 hours.</p>
+                  <p class="project-role"><span class="project-role-label">Role</span>Solo designer · Appreciated by EDIT Institute</p>
+                  <div class="project-actions">
+                    <a href="artistry-connect.html" class="project-btn">Read the case study</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Project 05: Club Duelz -->
+            <div class="project-stack">
+              <article class="project-card card-full" data-project="05">
+                <a href="club-duelz.html" class="project-visual" tabindex="-1" aria-hidden="true">
+                  <span class="visual-img-wrapper">
+                    <img src="assets/project_designathon.jpg?v=2" alt="">
+                  </span>
+                  <span class="project-visual-arrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg></span>
+                </a>
+                <div class="project-info">
+                  <p class="project-meta">
+                    <span class="project-number">05</span>
+                    <span class="project-type">Sports app, 5-day designathon</span>
+                    <span class="project-year">2025</span>
+                  </p>
+                  <h3 class="project-name">Club Duelz</h3>
+                  <p class="project-pitch">A real-time match manager for local football players in India. Featured in Best Work.</p>
+                  <p class="project-role"><span class="project-role-label">Role</span>Team lead · Team of 4 · Branding, UX, UI</p>
+                  <div class="project-actions">
+                    <a href="club-duelz.html" class="project-btn">Read the case study</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section class="about-section about-intro" id="about">
+        <div class="about-container">
+          <div class="about-intro-grid">
+            <div class="about-intro-text">
+              <p class="about-intro-lead">I'm a <span class="about-intro-accent">Product and UI/UX designer</span> who knows <span
+                  class="about-intro-accent">vibe coding</span> and loves creative experiments. I started as a frontend
+                developer and stayed for design, because I cared more about why the button went there than how to code
+                it.</p>
+              <a href="about.html" class="about-story-btn magnetic">Read my story</a>
+            </div>
+            <div class="about-intro-visual">
+              <svg class="about-intro-star" viewBox="0 0 100 100" aria-hidden="true">
+                <polygon points="50,0 54,38 90,30 58,48 80,80 50,56 20,80 42,48 10,30 46,38" fill="#5E1EE7" />
+              </svg>
+              <div class="about-intro-photo">
+                <img src="assets/about_portrait.jpg" alt="Krishna Banerjee" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- What I Bring Section (Sticky Card Stacking Effect) 
+      <section class="process-section" id="process">
+        <div class="process-pin">
+          <div class="process-container">
+            <div class="process-header">
+              <h2 class="process-title">My design <span class="process-title-accent">process</span></h2>
+            </div>
+            <ol class="process-steps">
+              <li class="process-step">
+                <div class="step-art" aria-hidden="true">
+                  <svg class="step-art-icon" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle></svg>
+                </div>
+                <div class="step-track" aria-hidden="true"><span class="step-line"></span><span
+                    class="step-num">1</span></div>
+                <h3 class="step-title">Understand</h3>
+                <p class="step-text">I obsess over the problem before touching Figma. User interviews, competitor
+                audits, heuristic reviews.</p>
+              </li>
+              <li class="process-step">
+                <div class="step-art" aria-hidden="true">
+                  <svg class="step-art-icon" viewBox="0 0 24 24"><line x1="6" y1="3" x2="6" y2="15"></line>
+                    <circle cx="18" cy="6" r="3"></circle>
+                    <circle cx="6" cy="18" r="3"></circle>
+                    <path d="M18 9a9 9 0 0 1-9 9"></path></svg>
+                </div>
+                <div class="step-track" aria-hidden="true"><span class="step-line"></span><span
+                    class="step-num">2</span></div>
+                <h3 class="step-title">Map</h3>
+                <p class="step-text">Flows, information architecture, rough wireframes. I work ugly first so the
+                thinking is clear.</p>
+              </li>
+              <li class="process-step">
+                <div class="step-art" aria-hidden="true">
+                  <svg class="step-art-icon" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline></svg>
+                </div>
+                <div class="step-track" aria-hidden="true"><span class="step-line"></span><span
+                    class="step-num">3</span></div>
+                <h3 class="step-title">Design</h3>
+                <p class="step-text">Polished, high-fidelity screens and prototypes, tested with feedback and iterated until
+                  they feel clear.</p>
+              </li>
+              <li class="process-step">
+                <div class="step-art" aria-hidden="true">
+                  <svg class="step-art-icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline></svg>
+                </div>
+                <div class="step-track" aria-hidden="true"><span class="step-line"></span><span
+                    class="step-num">4</span></div>
+                <h3 class="step-title">Build and ship</h3>
+                <p class="step-text">I take it from Figma to code myself and ship the real product, or hand developers clear
+                  specs.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>-->
+
+      <section class="skills-stack-section" id="skills-stack">
+        <div class="skills-stack-container bring-layout">
+          <div class="bring-head">
+            <h2 class="skills-stack-title">Design skills focused on <span class="bring-title-accent">clarity, usability,
+                and impact.</span></h2>
+            <p class="bring-sub">What I bring to the table, on every product and with every team I work with.</p>
+            <div class="bring-actions">
+              <a href="#footer" class="about-story-btn magnetic">Let's work together</a>
+            </div>
+          </div>
+          <ol class="bring-grid bring-list">
+              <li class="bring-card bring-row" style="--d:0ms">
+                <span class="bring-num">01</span>
+                <div class="bring-row-body">
+                  <h3 class="bring-title">Product &amp; UX design</h3>
+                  <p class="bring-text">I research users, map the flows, then prototype and test until the idea is clear.</p>
+                </div>
+              </li>
+              <li class="bring-card bring-row" style="--d:90ms">
+                <span class="bring-num">02</span>
+                <div class="bring-row-body">
+                  <h3 class="bring-title">UI &amp; design systems</h3>
+                  <p class="bring-text">Polished, responsive screens and dashboards, built on a design system that scales.</p>
+                </div>
+              </li>
+              <li class="bring-card bring-row" style="--d:180ms">
+                <span class="bring-num">03</span>
+                <div class="bring-row-body">
+                  <h3 class="bring-title">Design &rarr; code</h3>
+                  <p class="bring-text">I turn my designs into live landing pages and MVPs with AI-assisted coding.</p>
+                </div>
+              </li>
+              <li class="bring-card bring-row" style="--d:270ms">
+                <span class="bring-num">04</span>
+                <div class="bring-row-body">
+                  <h3 class="bring-title">Brand &amp; visual</h3>
+                  <p class="bring-text">Brand identity, social posts, posters and print that feel like one family.</p>
+                </div>
+              </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Fontober Top 100 Feature Section -->
+      <section class="events-section" id="events">
+        <div class="ev-pin">
+          <div class="ev-stage">
+            <article class="ev-slide ev-purple is-active">
+              <h2 class="ev-word ev-word-a events-title">Events &amp; <span>experiences.</span></h2>
+              <p class="ev-meta"><strong>Fontober 2025</strong><span>Designare · Typography challenge</span></p>
+              <div class="ev-media">
+                <div class="ev-frame"><img src="assets/Fontober/2.png" alt="Designed by Dreams Fontober poster series" draggable="false"></div>
+              </div>
+              <div class="ev-info">
+                <p>One font pairing, turned into a poster series that made the Top 100.</p>
+                <a href="https://drive.google.com/file/d/1KCpvYo97dGp0cKx-WRZhsJEtwwhHCHvG/view" target="_blank" rel="noopener noreferrer" class="ev-link">View the entry <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+              </div>
+              <h3 class="ev-word ev-word-b">Top 100</h3>
+            </article>
+            <article class="ev-slide ev-lime">
+              <p class="ev-word ev-word-a events-title" aria-hidden="true">Events &amp; <span>experiences.</span></p>
+              <p class="ev-meta"><strong>Newform · Sept 2025</strong><span>Monthly design challenge</span></p>
+              <div class="ev-media">
+                <div class="ev-frame"><img src="assets/Events/3.png" alt="SecondBrain landing page on a laptop" draggable="false"></div>
+              </div>
+              <div class="ev-info">
+                <p>Named Rising Talent for my live landing page for SecondBrain, an AI productivity partner.</p>
+                <div class="ev-actions">
+                  <a href="https://krishnaabanerjee.github.io/SecondBrain/" target="_blank" rel="noopener noreferrer" class="ev-link">View the live site <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+                  <a href="assets/Events/newform-rising-talent.mp4" target="_blank" rel="noopener noreferrer" class="ev-link-alt">View the award</a>
+                </div>
+              </div>
+              <h3 class="ev-word ev-word-b">Rising Talent</h3>
+            </article>
+            <article class="ev-slide ev-dark">
+              <p class="ev-word ev-word-a events-title" aria-hidden="true">Events &amp; <span>experiences.</span></p>
+              <p class="ev-meta"><strong>Designathon · Jul 2025</strong><span>Designare · 5-day hackathon</span></p>
+              <div class="ev-media">
+                <div class="ev-frame"><img src="assets/project_designathon.jpg?v=2" alt="Club Duelz app on a phone" draggable="false"></div>
+              </div>
+              <div class="ev-info">
+                <p>I led a team of 4 to design Club Duelz, a real-time match manager for local football players.</p>
+                <a href="club-duelz.html" class="ev-link">Read the case study <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+              </div>
+              <h3 class="ev-word ev-word-b">Best Work</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How I Work / My Design Process Section -->
+      <!-- Creative Lab Bento Grid Section -->
+      <section class="lab-section" id="lab">
+        <div class="spiral">
+            <img class="spiral-tile spiral-tile--tall" src="assets/posters/chaos-and-clarity.jpg" alt="" loading="lazy" draggable="false" data-x="-0.72" data-y="-0.45" data-r="-4" data-mx="-0.5" data-my="-0.62">
+            <img class="spiral-tile spiral-tile--tall" src="assets/posters/guidance.jpg" alt="" loading="lazy" draggable="false" data-x="0.70" data-y="0.40" data-r="4" data-mx="0.5" data-my="0.64">
+            <img class="spiral-tile" src="assets/posters/poster.jpg" alt="" loading="lazy" draggable="false" data-x="-0.40" data-y="0.70" data-r="3" data-mx="-0.48" data-my="0.66">
+            <img class="spiral-tile" src="assets/posters/newspaper.jpg" alt="" loading="lazy" draggable="false" data-x="0.42" data-y="-0.70" data-r="-3" data-mx="0.46" data-my="-0.70">
+            <img class="spiral-tile spiral-tile--small" src="assets/doodle/Frame%201000003362.jpg" alt="" loading="lazy" draggable="false" data-x="-0.86" data-y="0.42" data-r="6">
+            <img class="spiral-tile spiral-tile--small" src="assets/Photography/Frame%201000003408.jpg" alt="" loading="lazy" draggable="false" data-x="0.86" data-y="-0.40" data-r="-6">
+
+          <div class="spiral-centre">
+            <h2 class="lab-title">Where I play outside briefs.</h2>
+            <p class="lab-subtitle">Doodles, interaction experiments, poster work, type explorations.</p>
+            <a href="creative-lab.html" class="about-story-btn magnetic">Explore my creative lab</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-section" id="footer">
+      <div class="footer-container">
+
+        <!-- Top Row: Links and Description -->
+        <div class="footer-top-row">
+          <!-- Left Column: Links -->
+          <div class="footer-links-col">
+            <div class="footer-links">
+              <a href="mailto:banerjeekrishnaaa35@gmail.com" class="footer-link">EMAIL</a>
+              <a href="https://www.linkedin.com/in/krishna-banerjee-384554218" target="_blank"
+                class="footer-link">LINKEDIN</a>
+              <a href="https://www.behance.net/krishnabanerjee" target="_blank" class="footer-link">BEHANCE</a>
+              <a href="https://instagram.com/kryzen_ui_ux" target="_blank" class="footer-link">@KRYZEN_UI_UX</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Paragraph -->
+          <div class="footer-desc-col">
+            <p class="footer-description">Open to freelance projects and full-time UI/UX roles. If you have a product
+              that needs better design thinking then reach out.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Heading (Full Width for 2-row layout) -->
+        <div class="footer-heading-row">
+          <h2 class="footer-heading">Let's build something <br>worth using.</h2>
+        </div>
+
+        <!-- Giant Star Graphic (absolutely positioned behind/cropped) -->
+        <div class="footer-star-wrap">
+          <svg viewBox="0 0 200 200" class="footer-star-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon
+              points="100,10 113.8,66.2 163.6,36.4 133.8,86.2 190,100 133.8,113.8 163.6,163.6 113.8,133.8 100,190 86.2,133.8 36.4,163.6 66.2,113.8 10,100 66.2,86.2 36.4,36.4 86.2,66.2"
+              fill="#B7E900" />
+          </svg>
+        </div>
+
+        <!-- Bottom Metadata Bar -->
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 Krishna Banerjee. Designed in Figma.</p>
+          <p class="footer-location">West Bengal, India · Open to Remote</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Interactive AI Chatbot Widget -->
+    <div class="chatbot-widget">
+      <!-- Hover Tooltip -->
+      <div class="chatbot-tooltip">Ask Krishna's AI Assistant</div>
+
+      <!-- Chat Toggle Trigger -->
+      <button class="chatbot-toggle magnetic" id="chatToggle" aria-label="Open chat assistant">
+        <div class="bot-icon-wrapper">
+          <svg class="bot-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+        <span class="pulse-ring"></span>
+        <span class="chat-badge-dot"></span>
+      </button>
+
+      <!-- Chat Drawer -->
+      <div class="chatbot-drawer" id="chatDrawer">
+
+        <!-- Header -->
+        <div class="chat-header">
+          <div class="bot-avatar">
+            <span class="avatar-dot"></span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+              <circle cx="12" cy="5" r="2"></circle>
+              <path d="M12 7v4"></path>
+              <line x1="8" y1="16" x2="8" y2="16.01"></line>
+              <line x1="16" y1="16" x2="16" y2="16.01"></line>
+            </svg>
+          </div>
+          <div class="header-info">
+            <h4>KB Assistant</h4>
+            <span class="status-online">Online</span>
+          </div>
+          <button class="chat-close-btn magnetic" id="chatClose" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Chat History -->
+        <div class="chat-messages" id="chatMessages">
+          <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Predefined Quick Queries -->
+        <div class="chat-quick-queries" id="quickQueries">
+          <button class="quick-btn" data-query="Who is Krishna?">About Krishna</button>
+          <button class="quick-btn" data-query="What services do you offer?">Services</button>
+          <button class="quick-btn" data-query="Are you available for hiring?">Availability</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+          <textarea id="chatInput" rows="1" placeholder="Type a message..."
+            aria-label="Message to assistant"></textarea>
+          <button class="chat-send-btn magnetic" id="chatSend" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- NDA Toast Notification -->
+  <div class="nda-toast" id="ndaToast">
+    <div class="nda-toast-lock">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+      </svg>
+    </div>
+    <span>This project is NDA protected and cannot be viewed.</span>
+  </div>
+
+  <!-- Interactive JavaScript Scripts -->
+  <script src="src/header.js?v=2027-16"></script>
+  <script src="src/cursor.js?v=2027-13"></script>
+  <script src="src/parallax.js?v=2027-7"></script>
+  <script src="src/projects.js?v=2027-16"></script>
+  <script src="src/events.js?v=2027-9"></script>
+  <script src="src/lab.js?v=2027-6"></script>
+  <script src="src/chatbot.js?v=2027-1"></script>
+
+</body>
+
+</html>

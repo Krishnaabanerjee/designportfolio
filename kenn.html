@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenn: AI learning companion case study — Krishna Banerjee</title>
+  <meta name="description" content="How I designed Kenn, an adaptive AI learning companion that explains what self-taught learners should learn next and why.">
+
+  <!-- SEO & Open Graph Metadata -->
+  <meta property="og:title" content="Kenn: AI learning companion case study — Krishna Banerjee">
+  <meta property="og:description" content="How I designed Kenn, an adaptive AI learning companion that explains what self-taught learners should learn next and why.">
+  <meta property="og:type" content="article">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@400;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="src/style.css?v=2027-58">
+  <link rel="stylesheet" href="src/case-study.css?v=5">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+
+<body class="cs-page" style="--cs-accent: #0D2DFF;">
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor" id="customCursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-text"></span>
+  </div>
+
+  <!-- Tech Design Grid Overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- Main Container -->
+  <div class="page-container">
+
+    <!-- Navigation Header -->
+    <header class="header">
+      <a href="index.html#home" class="logo magnetic">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </span>
+        <span class="logo-text">Krishna Banerjee</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html#projects" class="nav-link magnetic">Explore Projects</a>
+        <a href="about.html" class="nav-link magnetic">About Me</a>
+        <a href="creative-lab.html" class="nav-link magnetic">Creative Lab</a>
+        <a href="resume.html" class="nav-link magnetic">Resume</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="#footer" class="btn btn-connect magnetic">Let's Connect</a>
+      </div>
+
+      <!-- Responsive Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <button class="drawer-close" id="drawerClose" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="drawer-nav">
+        <a href="index.html#projects" class="drawer-link">Explore Projects</a>
+        <a href="about.html" class="drawer-link">About Me</a>
+        <a href="creative-lab.html" class="drawer-link">Creative Lab</a>
+        <a href="resume.html" class="drawer-link">Resume</a>
+        <a href="#footer" class="drawer-link drawer-btn">Let's Connect</a>
+      </nav>
+    </div>
+
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero -->
+      <section class="cs-hero">
+        <div class="cs-wrap">
+          <a href="index.html#projects" class="cs-back magnetic"><span aria-hidden="true">←</span> All projects</a>
+          <p class="cs-meta"><span class="cs-num">01</span><span>AI product, concept to UI</span><span>2026</span></p>
+          <h1 class="cs-title">Kenn</h1>
+          <p class="cs-pitch">An adaptive AI learning companion that checks what self-taught learners really know, tells them why it suggests what's next, and admits when it's wrong.</p>
+          <div class="cs-actions">
+            <a href="https://kenn-dusky.vercel.app/" target="_blank" rel="noopener noreferrer" class="cs-btn magnetic">Open Kenn <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+            <a href="https://www.behance.net/gallery/255791993/Adaptive-AI-learning-companion-for-self-taught-learners" target="_blank" rel="noopener noreferrer" class="cs-link">View on Behance ↗</a>
+          </div>
+          <dl class="cs-facts">
+            <div><dt>Role</dt><dd>Product designer · Research, UX, UI</dd></div>
+            <div><dt>Type</dt><dd>Self-initiated concept</dd></div>
+            <div><dt>Tools</dt><dd>Figma, FigJam, Google Forms</dd></div>
+            <div><dt>Timeline</dt><dd>Ongoing concept</dd></div>
+          </dl>
+          <div class="cs-cover"><img src="assets/case-studies/kenn/v2-hero.webp" alt="Kenn landing page: Learn design, know it's working, surrounded by playful stickers" width="1440" height="900"></div>
+        </div>
+      </section>
+
+      <!-- Problem -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap cs-two">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Problem</p>
+            <h2 class="cs-h2">Learning isn't the problem. Knowing what to learn is.</h2>
+            <p class="cs-text">I lived this one. While learning UI/UX through YouTube, webinars and self-study, I had more resources than I could ever consume. But having resources didn't mean I had direction.</p>
+            <p class="cs-text">The internet had answers to almost everything, but nothing that understood <strong>what I already knew, where I was struggling, and where I wanted to go.</strong></p>
+          </div>
+          <div class="cs-reveal">
+            <ul class="cs-questions">
+              <li>What should I learn next?</li>
+              <li>Do I actually understand what I've studied?</li>
+              <li>Am I improving, or just consuming more content?</li>
+              <li>Which skills am I missing for the career I want?</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cs-wrap cs-reveal">
+          <p class="cs-text">I wanted to know if this was a personal frustration or something bigger, so I ran a survey with self-taught learners across different fields.</p>
+          <div class="cs-stats">
+            <div class="cs-stat"><b>100%</b><span>have abandoned a course from feeling overwhelmed</span></div>
+            <div class="cs-stat"><b>100%</b><span>would trust an AI roadmap, but only if it explains itself</span></div>
+            <div class="cs-stat"><b>2.5/5</b><span>average confidence that they're learning the right things</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Research -->
+      <section class="cs-section">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">Research process</p>
+            <h2 class="cs-h2">Three passes before touching Figma.</h2>
+          </div>
+          <div class="cs-cards cs-reveal">
+            <div class="cs-card"><span class="cs-card-num">01</span><h3>Secondary research</h3><p>Reddit, Quora and LinkedIn threads to map the shape of the problem before assuming anything.</p></div>
+            <div class="cs-card"><span class="cs-card-num">02</span><h3>Primary research</h3><p>A survey of self-directed learners about how they pick topics and judge their own progress.</p></div>
+            <div class="cs-card"><span class="cs-card-num">03</span><h3>Competitive audit</h3><p>Khanmigo, Duolingo Max, Coursera and enterprise skill-gap tools, compared side by side.</p></div>
+          </div>
+          <figure class="cs-figure cs-reveal">
+            <img src="assets/case-studies/kenn/research-board.webp" alt="FigJam board with research notes, competitor analysis and user journey" loading="lazy" width="1506" height="685">
+            <figcaption>The FigJam board where the research came together.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Insights -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">The insights</p>
+            <h2 class="cs-h2">The gap wasn't content. It was explainability.</h2>
+            <p class="cs-quote">People weren't struggling to find content. They were struggling to trust their own judgment about what to do with it.</p>
+            <p class="cs-text">Existing tools already solve parts of this. Khanmigo and Duolingo Max personalise learning inside their own structured content, and enterprise platforms detect skill gaps for corporate teams. <strong>But none of them serve someone learning UI/UX from twelve YouTube channels and a 1am Stack Overflow thread.</strong></p>
+          </div>
+          <div class="cs-cards cs-reveal" style="margin-top: 2.5rem;">
+            <div class="cs-card"><span class="cs-card-num">Finding 01</span><p>Learners find content easily, but struggle to decide what deserves their attention next.</p></div>
+            <div class="cs-card"><span class="cs-card-num">Finding 02</span><p>Finishing a tutorial or a course doesn't tell learners whether they can actually apply what they learned.</p></div>
+            <div class="cs-card"><span class="cs-card-num">Finding 03</span><p>People know they're "learning something", but can't clearly name what they don't understand.</p></div>
+            <div class="cs-card"><span class="cs-card-num">Finding 04</span><p>Someone starting from zero and someone with two years of experience shouldn't get the same curriculum.</p></div>
+            <div class="cs-card"><span class="cs-card-num">Finding 05</span><p>If AI decides what someone learns next, they need to understand why, and they need a way to disagree.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hardest decision -->
+      <section class="cs-section">
+        <div class="cs-wrap cs-reveal">
+          <p class="cs-eyebrow">The hardest design decision</p>
+          <h2 class="cs-h2">How does an AI know what someone has learned, when their content lives outside any platform I control?</h2>
+          <p class="cs-text">This isn't really a UX problem, it's a product architecture problem. Unlike Khan Academy or Duolingo, Kenn doesn't own the content its users learn from. I had to choose between two very different mechanisms.</p>
+          <div class="cs-compare">
+            <div class="cs-option"><small>Option A · Structured quiz</small><h3>Fast, clean baseline</h3><p>Gets someone a score in minutes. But it only works if you've written the right question for every micro-topic, and quietly becomes a content project as large as the product itself.</p></div>
+            <div class="cs-option is-b"><small>Option B · Free-text reflection</small><h3>Works anywhere</h3><p>Explain what you learned, in your own words. It works regardless of where you learned it, but is harder to assess quickly the very first time someone opens the app.</p></div>
+            <div class="cs-option is-resolve"><small>Resolution · Both, for different jobs</small><h3>The baseline gets you started. The journal does the real work.</h3><p>A short multiple-choice baseline gets someone into a personalised roadmap in under 3 minutes. An ongoing Learning Journal captures real understanding through free-text reflection over time, and that's what sets Kenn apart from a quiz app.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solution screens -->
+      <section class="cs-section is-accent">
+        <div class="cs-wrap">
+          <div class="cs-head cs-reveal">
+            <p class="cs-eyebrow">Solution</p>
+            <h2 class="cs-h2">Four screens, each answering one learner question.</h2>
+          </div>
+
+          <div class="cs-feature cs-reveal">
+            <div class="cs-feature-media"><img src="assets/case-studies/kenn/v2-today.webp" alt="Today screen: a 15-minute mission with three steps, resources, and a Why this, why now panel" loading="lazy" width="1440" height="1008"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Today · "What should I do right now?"</span>
+              <h3>Turning personalisation into one daily mission</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>Why</h4><p>A personalised roadmap is only useful if the learner knows what to do today. Learning shouldn't feel like another big course commitment.</p></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>One 15-minute mission broken into three concrete steps, with resources Kenn points to so learners choose the teacher they like. A <strong>"Why this, why now?"</strong> panel ties the mission to their goal and to evidence from their answers.</p></div>
+                <div class="cs-note"><h4>How it helps</h4><p>The mission ends with "I'm done, check my understanding", because watching isn't learning. Explaining it is.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature is-reverse cs-reveal">
+            <div class="cs-feature-media"><img src="assets/case-studies/kenn/v2-skillmap.webp" alt="Skill map ranked by goal, with an Up next and why row and skills grouped by foundations, JavaScript, frameworks and career" loading="lazy" width="1440" height="1247"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Skill map · "Why should I trust this?"</span>
+              <h3>Showing why, not just what</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>Why</h4><p>An AI roadmap easily feels like a black box. If Kenn simply said "Learn responsive design next", the learner would have no reason to believe it.</p></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>Kenn ranks each skill by <strong>how much it matters for the learner's goal</strong> and <strong>how big their gap is</strong>. "Up next, and why" lists the reasons behind each pick, and nothing is locked: Kenn is saying "this is the best next step for you right now".</p></div>
+                <div class="cs-note"><h4>How it helps</h4><p>Three principles: <strong>Explain</strong> the reasoning, <strong>Adapt</strong> as knowledge changes, and let learners <strong>Correct</strong> Kenn by tapping any skill to see the evidence.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature cs-reveal">
+            <div class="cs-feature-media"><img src="assets/case-studies/kenn/v2-teachback.webp" alt="Teach-back feedback showing a 75% score, what you nailed, what's missing, and one question to sit with" loading="lazy" width="1440" height="900"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Teach-back · "Do I actually understand this?"</span>
+              <h3>Measuring learning, not consumption</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>Why</h4><p>Hours of tutorials or ticked-off courses don't mean a concept has been understood. Kenn needs evidence beyond completion.</p></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>Learners explain the topic in their own words. Feedback shows <strong>what they nailed</strong>, <strong>what's missing</strong>, and one question to sit with, instead of a bare "Correct" or "Wrong".</p></div>
+                <div class="cs-note"><h4>How it helps</h4><p>The explanation becomes new evidence, and Kenn updates the skill map straight away. If the learner disagrees, they can open the skill and correct Kenn.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-feature is-reverse cs-reveal">
+            <div class="cs-feature-media"><img src="assets/case-studies/kenn/v2-progress.webp?v=2" alt="Progress screen comparing how sure you felt with how you did, next to a learning journal of evidence" loading="lazy" width="1440" height="1179"></div>
+            <div class="cs-feature-body">
+              <span class="cs-feature-label">Progress · "Am I improving?"</span>
+              <h3>Comparing confidence with results</h3>
+              <div class="cs-notes">
+                <div class="cs-note"><h4>Why</h4><p>Learners often feel more certain than their answers show, so "I feel like I'm learning" isn't a reliable signal.</p></div>
+                <div class="cs-note is-decision"><h4>Design decision</h4><p>Each skill shows <strong>how sure you felt</strong> next to <strong>how you did</strong>. A learning journal lists every piece of evidence Kenn uses to make decisions about the learner.</p></div>
+                <div class="cs-note"><h4>How it helps</h4><p>When someone is running ahead of themselves, Kenn asks for deeper explanations before moving on. And because it's their data, they can start over and erase all of it.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="cs-figure cs-reveal">
+            <img src="assets/case-studies/kenn/v2-today-dark.webp" alt="Today screen in dark mode" loading="lazy" width="1440" height="982">
+            <figcaption>Every screen works in light and dark mode.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- How Kenn works -->
+      <section class="cs-section">
+        <div class="cs-wrap cs-reveal">
+          <p class="cs-eyebrow">The system</p>
+          <h2 class="cs-h2">How Kenn works</h2>
+          <p class="cs-text">Every step feeds the next. Feedback from the learner is as much a signal as a quiz score.</p>
+          <ol class="cs-loop">
+            <li><span>User goal</span></li>
+            <li><span>Baseline assessment</span></li>
+            <li><span>Knowledge profile</span></li>
+            <li><span>Gap analysis</span></li>
+            <li><span>Personalised roadmap</span></li>
+            <li><span>Daily recommendation</span></li>
+            <li><span>Learning + practice</span></li>
+            <li><span>Knowledge check</span></li>
+            <li><span>Progress + reflection</span></li>
+            <li><span>User feedback</span></li>
+            <li><span>Updated profile → new recommendation</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Design language -->
+      <section class="cs-section">
+        <div class="cs-wrap">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Typography and colour</p>
+            <h2 class="cs-h2">A design language that feels like a study buddy, not a classroom.</h2>
+          </div>
+          <div class="cs-swatches has-lead cs-reveal">
+            <div class="cs-swatch is-lead"><i style="--c:#0D2DFF"></i><span>#0D2DFF<small>Primary</small></span></div>
+            <div class="cs-swatch is-lead"><i style="--c:#CDEF40"></i><span>#CDEF40<small>Secondary</small></span></div>
+            <div class="cs-swatch"><i style="--c:#1E1E1E"></i><span>#1E1E1E<small>Charcoal</small></span></div>
+            <div class="cs-swatch"><i style="--c:#43A047"></i><span>#43A047<small>Green</small></span></div>
+            <div class="cs-swatch"><i style="--c:#F44336"></i><span>#F44336<small>Red</small></span></div>
+            <div class="cs-swatch"><i style="--c:#F6F1E7"></i><span>#F6F1E7<small>Cream</small></span></div>
+            <div class="cs-swatch"><i style="--c:#FF5B2E"></i><span>#FF5B2E<small>Orange</small></span></div>
+            <div class="cs-swatch"><i style="--c:#E5397E"></i><span>#E5397E<small>Pink</small></span></div>
+            <div class="cs-swatch"><i style="--c:#7B3FF2"></i><span>#7B3FF2<small>Violet</small></span></div>
+            <div class="cs-swatch"><i style="--c:#0B1A8F"></i><span>#0B1A8F<small>Navy</small></span></div>
+          </div>
+          <div class="cs-type cs-reveal" style="font-family: 'Bricolage Grotesque', var(--font-main);">
+            <b>Bricolage Grotesque</b>
+            <ul><li style="font-weight:400">Regular</li><li style="font-weight:500">Medium</li><li style="font-weight:600">Semi-bold</li><li style="font-weight:800">Extra-bold</li></ul>
+          </div>
+          <div class="cs-gallery cs-reveal">
+            <figure><img src="assets/case-studies/kenn/brand-stickers.webp" alt="Kenn branded stickers" loading="lazy" width="1157" height="911"></figure>
+            <figure><img src="assets/case-studies/kenn/brand-card.webp" alt="Kenn branded card held in hands" loading="lazy" width="1142" height="885"></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reflection -->
+      <section class="cs-section is-soft">
+        <div class="cs-wrap cs-two">
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">Scope</p>
+            <h2 class="cs-h3">What I deliberately didn't build</h2>
+            <ul class="cs-checks is-cross">
+              <li>Social and community features</li>
+              <li>Leaderboards</li>
+              <li>Course marketplaces</li>
+              <li>Certificates</li>
+              <li>Mentor matching</li>
+              <li>Large content libraries</li>
+            </ul>
+            <p class="cs-text">Kenn's value isn't more learning content. It's helping learners understand what they need to learn, and why.</p>
+          </div>
+          <div class="cs-reveal">
+            <p class="cs-eyebrow">What I learned</p>
+            <h2 class="cs-h3">Designing Kenn changed how I think about AI products.</h2>
+            <p class="cs-text">At first I thought the challenge was designing an AI learning assistant. The harder problem was deciding <strong>what Kenn should know, what evidence it should use, how it should explain its reasoning, and what happens when it gets something wrong.</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Behance + next project -->
+      <section class="cs-end">
+        <div class="cs-wrap cs-end-grid cs-reveal">
+          <div class="cs-behance">
+            <div>
+              <p class="cs-eyebrow">Full presentation</p>
+              <h2 class="cs-h3">Want every screen and slide?</h2>
+              <p>The complete case study lives on Behance, with all the high-fidelity screens.</p>
+            </div>
+            <a href="https://www.behance.net/gallery/255791993/Adaptive-AI-learning-companion-for-self-taught-learners" target="_blank" rel="noopener noreferrer" class="cs-btn magnetic" style="align-self:flex-start;">View on Behance <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+          <a href="iraje-pam.html" class="cs-next">
+            <div>
+              <small>Next project</small>
+              <strong>Iraje PAM</strong>
+              <p>A security dashboard for enterprises, restructured so admins find what matters faster.</p>
+            </div>
+            <span class="cs-next-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer class="footer-section" id="footer">
+      <div class="footer-container">
+
+        <!-- Top Row: Links and Description -->
+        <div class="footer-top-row">
+          <!-- Left Column: Links -->
+          <div class="footer-links-col">
+            <div class="footer-links">
+              <a href="mailto:banerjeekrishnaaa35@gmail.com" class="footer-link">EMAIL</a>
+              <a href="https://www.linkedin.com/in/krishna-banerjee-384554218" target="_blank"
+                class="footer-link">LINKEDIN</a>
+              <a href="https://www.behance.net/krishnabanerjee" target="_blank" class="footer-link">BEHANCE</a>
+              <a href="https://instagram.com/kryzen_ui_ux" target="_blank" class="footer-link">@KRYZEN_UI_UX</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Paragraph -->
+          <div class="footer-desc-col">
+            <p class="footer-description">Open to freelance projects and full-time UI/UX roles. If you have a product
+              that needs better design thinking then reach out.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Row: Heading (Full Width for 2-row layout) -->
+        <div class="footer-heading-row">
+          <h2 class="footer-heading">Let's build something <br>worth using.</h2>
+        </div>
+
+        <!-- Giant Star Graphic (absolutely positioned behind/cropped) -->
+        <div class="footer-star-wrap">
+          <svg viewBox="0 0 200 200" class="footer-star-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon
+              points="100,10 113.8,66.2 163.6,36.4 133.8,86.2 190,100 133.8,113.8 163.6,163.6 113.8,133.8 100,190 86.2,133.8 36.4,163.6 66.2,113.8 10,100 66.2,86.2 36.4,36.4 86.2,66.2"
+              fill="#B7E900" />
+          </svg>
+        </div>
+
+        <!-- Bottom Metadata Bar -->
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 Krishna Banerjee. Designed in Figma.</p>
+          <p class="footer-location">West Bengal, India · Open to Remote</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Interactive AI Chatbot Widget -->
+    <div class="chatbot-widget">
+      <!-- Hover Tooltip -->
+      <div class="chatbot-tooltip">Ask Krishna's AI Assistant</div>
+
+      <!-- Chat Toggle Trigger -->
+      <button class="chatbot-toggle magnetic" id="chatToggle" aria-label="Open chat assistant">
+        <div class="bot-icon-wrapper">
+          <svg class="bot-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+        <span class="pulse-ring"></span>
+        <span class="chat-badge-dot"></span>
+      </button>
+
+      <!-- Chat Drawer -->
+      <div class="chatbot-drawer" id="chatDrawer">
+
+        <!-- Header -->
+        <div class="chat-header">
+          <div class="bot-avatar">
+            <span class="avatar-dot"></span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+              <circle cx="12" cy="5" r="2"></circle>
+              <path d="M12 7v4"></path>
+              <line x1="8" y1="16" x2="8" y2="16.01"></line>
+              <line x1="16" y1="16" x2="16" y2="16.01"></line>
+            </svg>
+          </div>
+          <div class="header-info">
+            <h4>KB Assistant</h4>
+            <span class="status-online">Online</span>
+          </div>
+          <button class="chat-close-btn magnetic" id="chatClose" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Chat History -->
+        <div class="chat-messages" id="chatMessages">
+          <!-- Dynamically populated by JS -->
+        </div>
+
+        <!-- Predefined Quick Queries -->
+        <div class="chat-quick-queries" id="quickQueries">
+          <button class="quick-btn" data-query="Who is Krishna?">About Krishna</button>
+          <button class="quick-btn" data-query="What services do you offer?">Services</button>
+          <button class="quick-btn" data-query="Are you available for hiring?">Availability</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+          <textarea id="chatInput" rows="1" placeholder="Type a message..."
+            aria-label="Message to assistant"></textarea>
+          <button class="chat-send-btn magnetic" id="chatSend" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript Scripts -->
+  <script src="src/cursor.js?v=2027-13"></script>
+  <script src="src/parallax.js?v=2027-7"></script>
+  <script src="src/chatbot.js?v=2027-1"></script>
+  <script src="src/case-study.js?v=1"></script>
+
+</body>
+
+</html>
